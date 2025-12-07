@@ -1,0 +1,1 @@
+{"version":3,"file":"migrate.d.ts","sourceRoot":"","sources":["../../src/database/migrate.ts"],"names":[],"mappings":"AAIA,iBAAe,aAAa,kBAsD3B;AAED,iBAAe,qBAAqB,kBAoCnC;AAED,iBAAe,eAAe,CAAC,IAAI,EAAE,MAAM,iBAsB1C;AAiFD,OAAO,EAAE,aAAa,EAAE,qBAAqB,EAAE,eAAe,EAAE,CAAC"}

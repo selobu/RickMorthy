@@ -1,0 +1,53 @@
+# Character GraphQL Schema
+
+type Character {
+  id: ID!
+  external_id: String!
+  name: String!
+  status: String!
+  species: String!
+  type: String
+  gender: String!
+  origin: Location
+  location: Location
+  image: String!
+  episode: [String!]!
+  url: String!
+  created: String!
+}
+
+type Location {
+  name: String!
+  url: String!
+}
+
+input CharacterFilterInput {
+  name: String
+  status: String
+  species: String
+  type: String
+  gender: String
+  page: Int = 1
+  limit: Int = 20
+}
+
+type CharacterResponse {
+  characters: [Character!]!
+  total: Int!
+  page: Int!
+  totalPages: Int!
+  hasNextPage: Boolean!
+  hasPreviousPage: Boolean!
+}
+
+type Query {
+  """
+  Search for Rick and Morty characters with optional filters
+  """
+  characters(filters: CharacterFilterInput): CharacterResponse!
+  
+  """
+  Get a single character by ID
+  """
+  character(id: ID!): Character
+}
