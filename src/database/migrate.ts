@@ -1,8 +1,10 @@
 import { Umzug, SequelizeStorage } from 'umzug';
 import { logger } from '../utils/logger';
-import { getSequelizeInstance } from './connection';
+import { connectDatabase, getSequelizeInstance } from './connection';
 
 async function runMigrations() {
+  // Connect to database first
+  await connectDatabase();
   const sequelize = getSequelizeInstance();
   
   const umzug = new Umzug({
@@ -59,6 +61,8 @@ async function runMigrations() {
 }
 
 async function rollbackLastMigration() {
+  // Connect to database first
+  await connectDatabase();
   const sequelize = getSequelizeInstance();
   
   const umzug = new Umzug({
