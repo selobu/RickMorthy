@@ -1,5 +1,5 @@
 import { Character } from './models/Character';
-import { getSequelizeInstance } from './connection';
+import { connectDatabase, getSequelizeInstance } from './connection';
 import { logger } from '../utils/logger';
 import { RickMortyApiService } from '../services/rickmorty-api.service';
 
@@ -7,8 +7,14 @@ async function runSeed() {
   try {
     logger.info('Starting database seed...');
 
+    // Connect to database first
+    await connectDatabase();
+    
     // Get sequelize instance
     const sequelize = getSequelizeInstance();
+    
+    // Initialize the Character model before using it
+    await Character.ensureInitialized();
     
     // Sync models (creates tables if they don't exist)
     await sequelize.sync({ force: false });

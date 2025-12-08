@@ -3,10 +3,10 @@
  * 
  * This module provides a collection of standard decorators for common use cases.
  * All decorators follow TypeScript's decorator specification and support metadata reflection.
+ * 
+ * IMPORTANT: reflect-metadata must be imported in the main entry file (app.ts) before any decorators are used.
  */
 
-// Import reflect-metadata for metadata reflection API
-import 'reflect-metadata';
 // Import performance API for timing measurements
 import { performance } from 'perf_hooks';
 

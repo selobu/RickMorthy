@@ -4,7 +4,8 @@
   "description": "GraphQL API for searching Rick and Morty characters with caching and database storage",
   "main": "dist/app.js",
   "scripts": {
-    "dev": "nodemon src/app.ts",
+    "dev": "nodemon",
+    "dev:docker": "tsc --watch & nodemon --watch dist --exec 'node dist/app.js'",
     "build": "tsc",
     "start": "node dist/app.js",
     "test": "jest",
