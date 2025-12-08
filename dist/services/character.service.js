@@ -248,12 +248,12 @@ class CharacterService {
     }
     mapToGraphQLType(character) {
         return {
-            id: character.id,
-            external_id: character.external_id,
+            id: character.id.toString(),
+            external_id: character.external_id.toString(),
             name: character.name,
             status: character.status,
             species: character.species,
-            type: character.type,
+            type: character.type ?? undefined,
             gender: character.gender,
             origin: character.origin_name && character.origin_name !== 'unknown'
                 ? { name: character.origin_name, url: character.origin_url }

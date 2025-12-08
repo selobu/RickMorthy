@@ -1,12 +1,12 @@
-import cron from 'node-cron';
-import { CharacterService } from '../services/character.service';
+import cron, { ScheduledTask } from 'node-cron';
+import { CharacterService, SyncStats } from '../services/character.service';
 import { CacheService } from '../cache/redis';
 import { logger } from '../utils/logger';
 
 export class Scheduler {
   private characterService: CharacterService;
   private cacheService: CacheService;
-  private jobs: Map<string, cron.ScheduledTask> = new Map();
+  private jobs: Map<string, ScheduledTask> = new Map();
 
   constructor() {
     this.characterService = new CharacterService();
@@ -137,7 +137,7 @@ export class Scheduler {
     }
   }
 
-  startManualCharacterSync(): Promise<void> {
+  startManualCharacterSync(): Promise<SyncStats> {
     logger.info('Starting manual character sync');
     return this.characterService.syncCharactersFromApi();
   }

@@ -60,7 +60,7 @@ cat > package-corrected.json << 'EOF'
     "node-cron": "^3.0.2",
     "winston": "^3.10.0",
     "umzug": "^3.5.0",
-    "type-graphql": "^1.1.1",
+    "type-graphql": "^2.0.0-rc.2",
     "reflect-metadata": "^0.2.0",
     "swagger-ui-express": "^5.0.0",
     "yaml": "^2.3.4"

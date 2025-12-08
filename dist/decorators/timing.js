@@ -4,7 +4,7 @@ exports.timing = timing;
 exports.timingAll = timingAll;
 exports.measureExecutionTime = measureExecutionTime;
 function timing(label) {
-    return function (target, propertyKey, descriptor) {
+    return function (_target, propertyKey, descriptor) {
         const originalMethod = descriptor.value;
         const methodName = String(propertyKey);
         const timingLabel = label || methodName;

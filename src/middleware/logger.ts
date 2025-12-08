@@ -47,6 +47,7 @@ export function graphqlLogger(info: any) {
         logger.error(`GraphQL error in ${operationName}:`, {
           operationName,
           duration,
+          variables,
           errors: errors.map(e => e.message),
         });
       }
@@ -56,6 +57,7 @@ export function graphqlLogger(info: any) {
       logger.info(`GraphQL operation ${operationName} completed in ${duration}ms`, {
         operationName,
         duration,
+        variables,
         hasErrors: response.errors && response.errors.length > 0,
       });
     },
