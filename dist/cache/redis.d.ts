@@ -1,3 +1,4 @@
+import Redis from 'ioredis';
 export declare class CacheService {
     private client;
     private isConnected;
@@ -27,6 +28,7 @@ export declare class CacheService {
     }>;
     disconnect(): Promise<void>;
     isReady(): boolean;
+    getClient(): Redis | null;
     getPipeline(): import("ioredis").ChainableCommander;
     incr(key: string): Promise<number>;
     del(key: string): Promise<number>;

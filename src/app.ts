@@ -1,3 +1,6 @@
+// Import reflect-metadata first to enable decorator metadata reflection
+import 'reflect-metadata';
+
 import express from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
@@ -11,11 +14,12 @@ import { createLogger } from './utils/logger';
 import { requestLogger } from './middleware/logger';
 import { errorHandler } from './middleware/errorHandler';
 import { createApolloServer } from './graphql/server';
-import { connectDatabase } from './database/connection';
-import { connectRedis } from './cache/redis';
+import { connectDatabase, getSequelizeInstance } from './database/connection';
+import { connectRedis, getCacheService } from './cache/redis';
 import { startCronJobs } from './jobs/scheduler';
 import { config } from './config';
 import { Request, Response } from 'express';
+import { createContext } from './graphql/context';
 
 export async function createApp() {
   const app = express();
@@ -106,11 +110,16 @@ export async function createApp() {
       express.json(),
       expressMiddleware(apolloServer, {
         context: async ({ req, res }: { req: Request; res: Response }) => {
-          return {
-            req,
-            res,
-            logger,
-          };
+          // Get Redis and database instances
+          const redis = getCacheService()?.getClient();
+          const db = getSequelizeInstance();
+          
+          if (!redis) {
+            throw new Error('Redis client not available');
+          }
+          
+          // Use the createContext function to ensure proper typing
+          return createContext(req, res, redis, db);
         },
       })
     );

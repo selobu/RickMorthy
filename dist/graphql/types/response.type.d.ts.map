@@ -1,0 +1,1 @@
+{"version":3,"file":"response.type.d.ts","sourceRoot":"","sources":["../../../src/graphql/types/response.type.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,SAAS,EAAE,MAAM,kBAAkB,CAAC;AAE7C,qBACa,kBAAkB;IAE7B,UAAU,EAAG,SAAS,EAAE,CAAC;IAGzB,KAAK,EAAG,MAAM,CAAC;IAGf,IAAI,EAAG,MAAM,CAAC;IAGd,UAAU,EAAG,MAAM,CAAC;IAGpB,WAAW,EAAG,OAAO,CAAC;IAGtB,eAAe,EAAG,OAAO,CAAC;CAC3B"}

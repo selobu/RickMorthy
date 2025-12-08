@@ -17,7 +17,9 @@
     "format": "prettier --write src/**/*.ts",
     "migrate": "ts-node src/database/migrate.ts",
     "seed": "ts-node src/database/seed.ts",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "generate": "graphql-codegen",
+    "generate:watch": "graphql-codegen --watch"
   },
   "keywords": [
     "graphql",
@@ -50,11 +52,15 @@
     "sequelize": "^6.35.0",
     "swagger-ui-express": "^5.0.1",
     "type-graphql": "^2.0.0-rc.2",
+    "typedi": "^0.10.0",
     "umzug": "^3.5.0",
     "winston": "^3.10.0",
     "yaml": "^2.3.4"
   },
   "devDependencies": {
+    "@graphql-codegen/cli": "^5.0.7",
+    "@graphql-codegen/typescript": "^4.0.0",
+    "@graphql-codegen/typescript-resolvers": "^4.0.0",
     "@types/compression": "^1.7.2",
     "@types/cors": "^2.8.15",
     "@types/express": "^4.17.20",

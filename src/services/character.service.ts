@@ -1,11 +1,11 @@
 import { Character as CharacterModel } from '../database/models/Character';
-import { Character, CharacterResponse, CharacterFilterInput } from '../graphql/schema/types';
+import { Character as GraphQLCharacter, CharacterResponse, CharacterFilterInput } from '../graphql/schema/types';
 import { RickMortyApiService } from './rickmorty-api.service';
 import { CacheService } from '../cache/redis';
 import { logger } from '../utils/logger';
 import { DataHasher } from '../utils/data-hash';
 import { Op } from 'sequelize';
-import { timing } from '../decorators/timing';
+import { timing } from '../decorators';
 
 export interface SyncStats {
   totalProcessed: number;
@@ -42,8 +42,8 @@ export class CharacterService {
       species, 
       type, 
       gender, 
-      page = 1, 
-      limit = 20 
+      page, 
+      limit 
     } = filters;
 
     // Generate cache key based on filters
@@ -81,8 +81,12 @@ export class CharacterService {
       where.gender = gender;
     }
 
+    // Handle null/undefined values for pagination with proper defaults
+    const pageNumber = page ?? 1;
+    const limitNumber = limit ?? 20;
+    
     // Calculate pagination
-    const offset = (page - 1) * limit;
+    const offset = (pageNumber - 1) * limitNumber;
 
     try {
       // Ensure model is initialized before use
@@ -91,7 +95,7 @@ export class CharacterService {
       // Query database
       const { count, rows } = await CharacterModel.findAndCountAll({
         where,
-        limit,
+        limit: limitNumber,
         offset,
         order: [['name', 'ASC']]
       });
@@ -101,10 +105,10 @@ export class CharacterService {
       const result: CharacterResponse = {
         characters,
         total: count,
-        page,
-        totalPages: Math.ceil(count / limit),
-        hasNextPage: page * limit < count,
-        hasPreviousPage: page > 1
+        page: pageNumber,
+        totalPages: Math.ceil(count / limitNumber),
+        hasNextPage: pageNumber * limitNumber < count,
+        hasPreviousPage: pageNumber > 1
       };
 
       // Cache the result for 5 minutes
@@ -117,7 +121,7 @@ export class CharacterService {
     }
   }
 
-  async getCharacterById(id: string): Promise<Character | null> {
+  async getCharacterById(id: string): Promise<GraphQLCharacter | null> {
     const cacheKey = `character:${id}`;
     
     // Try cache first
@@ -348,10 +352,11 @@ export class CharacterService {
     return this.saveOrUpdateCharacter(apiCharacter);
   }
 
-  private mapToGraphQLType(character: CharacterModel): Character {
+  private mapToGraphQLType(character: CharacterModel): any {
+    // Map to match the TypeGraphQL Character class structure
+    // This returns an object compatible with the resolver's expected type
     return {
-      id: character.id.toString(),
-      external_id: character.external_id.toString(),
+      id: character.external_id.toString(), // Use external_id for GraphQL ID
       name: character.name,
       status: character.status,
       species: character.species,
@@ -366,7 +371,7 @@ export class CharacterService {
       image: character.image,
       episode: character.episode,
       url: character.url,
-      created: character.created
+      created: character.created.toISOString()
     };
   }
 

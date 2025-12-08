@@ -1,0 +1,5 @@
+# Import all schema definitions
+# This is the main GraphQL schema file that imports all other schema files
+
+# Import character schema
+import "./character.graphql"
