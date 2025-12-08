@@ -4,6 +4,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 };
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.createApp = createApp;
+require("reflect-metadata");
 const express_1 = __importDefault(require("express"));
 const cors_1 = __importDefault(require("cors"));
 const helmet_1 = __importDefault(require("helmet"));
@@ -21,6 +22,7 @@ const connection_1 = require("./database/connection");
 const redis_1 = require("./cache/redis");
 const scheduler_1 = require("./jobs/scheduler");
 const config_1 = require("./config");
+const context_1 = require("./graphql/context");
 async function createApp() {
     const app = (0, express_1.default)();
     const logger = (0, logger_1.createLogger)('app');
@@ -81,11 +83,12 @@ async function createApp() {
         await apolloServer.start();
         app.use('/graphql', (0, cors_1.default)(), express_1.default.json(), (0, express4_1.expressMiddleware)(apolloServer, {
             context: async ({ req, res }) => {
-                return {
-                    req,
-                    res,
-                    logger,
-                };
+                const redis = (0, redis_1.getCacheService)()?.getClient();
+                const db = (0, connection_1.getSequelizeInstance)();
+                if (!redis) {
+                    throw new Error('Redis client not available');
+                }
+                return (0, context_1.createContext)(req, res, redis, db);
             },
         }));
         logger.info(`GraphQL server ready at http://localhost:${config_1.config.port}/graphql`);

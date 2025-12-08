@@ -325,6 +325,10 @@ export class CacheService {
     return this.isConnected;
   }
 
+  getClient(): Redis | null {
+    return this.client;
+  }
+
   getPipeline() {
     if (!this.client) {
       throw new Error('Redis client not initialized');

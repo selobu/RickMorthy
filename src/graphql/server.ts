@@ -1,7 +1,9 @@
 import { ApolloServer } from '@apollo/server';
 import { buildSchema } from 'type-graphql';
-import { CharacterResolver } from './resolvers/character';
+import { CharacterResolver } from './resolvers/character.resolver';
 import { logger } from '../utils/logger';
+import { Container } from 'typedi';
+import { GraphQLContext } from './context';
 
 export async function createApolloServer() {
   try {
@@ -10,9 +12,10 @@ export async function createApolloServer() {
     const schema = await buildSchema({
       resolvers: [CharacterResolver],
       validate: true,
+      container: Container,
     });
 
-    const server = new ApolloServer({
+    const server = new ApolloServer<GraphQLContext>({
       schema,
       introspection: process.env.NODE_ENV !== 'production',
       formatError: (formattedError, error) => {

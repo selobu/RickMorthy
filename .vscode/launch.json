@@ -10,7 +10,7 @@
             "name": "Run tsserver",
             "runtimeExecutable": "tsserver",
             "cwd": "${workspaceFolder}",
-            "args": []
+            "args": [],
         },
         {
             "type": "node",
@@ -19,11 +19,11 @@
             "skipFiles": [
                 "<node_internals>/**"
             ],
-            "program": "${workspaceFolder}\\dist\\app.js",
+            "program": "${workspaceFolder}/src/app.ts",
             "preLaunchTask": "tsc: build - tsconfig.json",
             "outFiles": [
                 "${workspaceFolder}/dist/**/*.js"
-            ]
+            ],
         }
     ]
 }

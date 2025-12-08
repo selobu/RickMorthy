@@ -1,0 +1,408 @@
+2025-12-08 12:07:15 [warn]: Failed to load API documentation: ENOENT: no such file or directory, open 'C:\Users\selob\Proyectos\RickMorthy\dist\docs\openapi.yaml' {
+  "service": "app",
+  "errno": -4058,
+  "code": "ENOENT",
+  "syscall": "open",
+  "path": "C:\\Users\\selob\\Proyectos\\RickMorthy\\dist\\docs\\openapi.yaml"
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\selob\Proyectos\RickMorthy\dist\docs\openapi.yaml'
+    at Object.readFileSync (node:fs:440:20)
+    at createApp (C:\Users\selob\Proyectos\RickMorthy\dist\app.js:45:45)
+    at C:\Users\selob\Proyectos\RickMorthy\dist\app.js:111:31
+    at Object.<anonymous> (C:\Users\selob\Proyectos\RickMorthy\dist\app.js:122:7)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+2025-12-08 12:07:15 [info]: Connecting to database... {
+  "service": "app"
+}
+2025-12-08 12:07:16 [debug]: Executing (default): SELECT 1+1 AS result {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Database connection established successfully {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Database connected successfully {
+  "service": "app"
+}
+2025-12-08 12:07:16 [debug]: Executing (default): SELECT 1+1 AS result {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Database models synchronized {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Connecting to Redis... {
+  "service": "app"
+}
+2025-12-08 12:07:16 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Building GraphQL schema... {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Setting up GraphQL server... {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: GraphQL server ready at http://localhost:4000/graphql {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Starting cron jobs... {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Server starting on port 4000 {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: GraphQL schema built successfully {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Starting all scheduled jobs {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Character sync job scheduled (every 12 hours at 00:00 and 12:00 UTC) {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Cache cleanup job scheduled (every 6 hours at minute 30) {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Health check job scheduled (every hour at minute 15) {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Started 3 scheduled jobs {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Cron jobs started via startCronJobs function {
+  "service": "app"
+}
+2025-12-08 12:07:16 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:07:16 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:07:16 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:07:39 [warn]: Failed to load API documentation: ENOENT: no such file or directory, open 'C:\Users\selob\Proyectos\RickMorthy\dist\docs\openapi.yaml' {
+  "service": "app",
+  "errno": -4058,
+  "code": "ENOENT",
+  "syscall": "open",
+  "path": "C:\\Users\\selob\\Proyectos\\RickMorthy\\dist\\docs\\openapi.yaml"
+}
+Error: ENOENT: no such file or directory, open 'C:\Users\selob\Proyectos\RickMorthy\dist\docs\openapi.yaml'
+    at Object.readFileSync (node:fs:440:20)
+    at createApp (C:\Users\selob\Proyectos\RickMorthy\dist\app.js:45:45)
+    at C:\Users\selob\Proyectos\RickMorthy\dist\app.js:111:31
+    at Object.<anonymous> (C:\Users\selob\Proyectos\RickMorthy\dist\app.js:122:7)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+2025-12-08 12:07:39 [info]: Connecting to database... {
+  "service": "app"
+}
+2025-12-08 12:07:39 [debug]: Executing (default): SELECT 1+1 AS result {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Database connection established successfully {
+  "service": "app"
+}
+2025-12-08 12:07:39 [debug]: Executing (default): SELECT 1+1 AS result {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Database connected successfully {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Database models synchronized {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Connecting to Redis... {
+  "service": "app"
+}
+2025-12-08 12:07:39 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Building GraphQL schema... {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Setting up GraphQL server... {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: GraphQL server ready at http://localhost:4000/graphql {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Starting cron jobs... {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Server starting on port 4000 {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: GraphQL schema built successfully {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Starting all scheduled jobs {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Character sync job scheduled (every 12 hours at 00:00 and 12:00 UTC) {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Cache cleanup job scheduled (every 6 hours at minute 30) {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Health check job scheduled (every hour at minute 15) {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Started 3 scheduled jobs {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Cron jobs started via startCronJobs function {
+  "service": "app"
+}
+2025-12-08 12:07:39 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:07:39 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:07:39 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:08:01 [warn]: Redis reconnecting attempt 1, delay: 5000ms {
+  "service": "app"
+}
+2025-12-08 12:08:01 [warn]: Redis connection closed {
+  "service": "app"
+}
+2025-12-08 12:08:01 [info]: Redis reconnecting... {
+  "service": "app"
+}
+2025-12-08 12:08:01 [warn]: Redis reconnecting attempt 1, delay: 5000ms {
+  "service": "app"
+}
+2025-12-08 12:08:01 [warn]: Redis connection closed {
+  "service": "app"
+}
+2025-12-08 12:08:01 [info]: Redis reconnecting... {
+  "service": "app"
+}
+2025-12-08 12:08:01 [warn]: Redis reconnecting attempt 1, delay: 5000ms {
+  "service": "app"
+}
+2025-12-08 12:08:01 [warn]: Redis connection closed {
+  "service": "app"
+}
+2025-12-08 12:08:01 [info]: Redis reconnecting... {
+  "service": "app"
+}
+2025-12-08 12:08:06 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:06 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:06 [warn]: Redis reconnecting attempt 2, delay: 10000ms {
+  "service": "app"
+}
+2025-12-08 12:08:06 [warn]: Redis connection closed {
+  "service": "app"
+}
+2025-12-08 12:08:06 [info]: Redis reconnecting... {
+  "service": "app"
+}
+2025-12-08 12:08:06 [warn]: Redis reconnecting attempt 2, delay: 10000ms {
+  "service": "app"
+}
+2025-12-08 12:08:06 [warn]: Redis connection closed {
+  "service": "app"
+}
+2025-12-08 12:08:06 [info]: Redis reconnecting... {
+  "service": "app"
+}
+2025-12-08 12:08:06 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:06 [warn]: Redis reconnecting attempt 2, delay: 10000ms {
+  "service": "app"
+}
+2025-12-08 12:08:06 [warn]: Redis connection closed {
+  "service": "app"
+}
+2025-12-08 12:08:06 [info]: Redis reconnecting... {
+  "service": "app"
+}
+2025-12-08 12:08:16 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:16 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:16 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:16 [warn]: Redis reconnecting attempt 3, delay: 15000ms {
+  "service": "app"
+}
+2025-12-08 12:08:16 [warn]: Redis connection closed {
+  "service": "app"
+}
+2025-12-08 12:08:16 [info]: Redis reconnecting... {
+  "service": "app"
+}
+2025-12-08 12:08:16 [warn]: Redis reconnecting attempt 3, delay: 15000ms {
+  "service": "app"
+}
+2025-12-08 12:08:16 [warn]: Redis connection closed {
+  "service": "app"
+}
+2025-12-08 12:08:16 [info]: Redis reconnecting... {
+  "service": "app"
+}
+2025-12-08 12:08:16 [warn]: Redis reconnecting attempt 3, delay: 15000ms {
+  "service": "app"
+}
+2025-12-08 12:08:16 [warn]: Redis connection closed {
+  "service": "app"
+}
+2025-12-08 12:08:16 [info]: Redis reconnecting... {
+  "service": "app"
+}
+2025-12-08 12:08:31 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:31 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:31 [warn]: Redis reconnecting attempt 4, delay: 20000ms {
+  "service": "app"
+}
+2025-12-08 12:08:31 [warn]: Redis connection closed {
+  "service": "app"
+}
+2025-12-08 12:08:31 [info]: Redis reconnecting... {
+  "service": "app"
+}
+2025-12-08 12:08:31 [warn]: Redis reconnecting attempt 4, delay: 20000ms {
+  "service": "app"
+}
+2025-12-08 12:08:31 [warn]: Redis connection closed {
+  "service": "app"
+}
+2025-12-08 12:08:31 [info]: Redis reconnecting... {
+  "service": "app"
+}
+2025-12-08 12:08:31 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:31 [warn]: Redis reconnecting attempt 4, delay: 20000ms {
+  "service": "app"
+}
+2025-12-08 12:08:31 [warn]: Redis connection closed {
+  "service": "app"
+}
+2025-12-08 12:08:31 [info]: Redis reconnecting... {
+  "service": "app"
+}
+2025-12-08 12:08:51 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:08:51 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:08:51 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:08:51 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:08:51 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:08:51 [info]: Redis ready {
+  "service": "app"
+}

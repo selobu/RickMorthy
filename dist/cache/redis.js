@@ -294,6 +294,9 @@ class CacheService {
     isReady() {
         return this.isConnected;
     }
+    getClient() {
+        return this.client;
+    }
     getPipeline() {
         if (!this.client) {
             throw new Error('Redis client not initialized');

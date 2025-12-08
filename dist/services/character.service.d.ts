@@ -1,5 +1,5 @@
 import { Character as CharacterModel } from '../database/models/Character';
-import { Character, CharacterResponse, CharacterFilterInput } from '../graphql/schema/types';
+import { Character as GraphQLCharacter, CharacterResponse, CharacterFilterInput } from '../graphql/schema/types';
 export interface SyncStats {
     totalProcessed: number;
     created: number;
@@ -21,7 +21,7 @@ export declare class CharacterService {
     private cacheService;
     constructor();
     searchCharacters(filters: CharacterFilterInput): Promise<CharacterResponse>;
-    getCharacterById(id: string): Promise<Character | null>;
+    getCharacterById(id: string): Promise<GraphQLCharacter | null>;
     syncCharactersFromApi(): Promise<SyncStats>;
     private saveOrUpdateCharacterWithChangeDetection;
     private saveOrUpdateCharacter;

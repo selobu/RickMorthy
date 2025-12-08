@@ -1,53 +1,112 @@
-# Character GraphQL Schema
-
+"""
+Character type representing a Rick and Morty character
+"""
 type Character {
+  """Unique identifier for the character"""
   id: ID!
-  external_id: String!
+  
+  """Name of the character"""
   name: String!
+  
+  """Status of the character (Alive, Dead, unknown)"""
   status: String!
+  
+  """Species of the character"""
   species: String!
+  
+  """Type or subspecies of the character"""
   type: String
+  
+  """Gender of the character (Male, Female, Genderless, unknown)"""
   gender: String!
+  
+  """Character's origin location"""
   origin: Location
+  
+  """Character's last known location"""
   location: Location
+  
+  """Link to the character's image"""
   image: String!
+  
+  """List of episodes in which this character appeared"""
   episode: [String!]!
+  
+  """Link to the character's URL"""
   url: String!
+  
+  """Time at which the character was created in the database"""
   created: String!
 }
 
+"""
+Location type representing a location in the Rick and Morty universe
+"""
 type Location {
+  """Name of the location"""
   name: String!
+  
+  """URL to the location's endpoint"""
   url: String!
 }
 
+"""
+Input for filtering characters
+"""
 input CharacterFilterInput {
+  """Filter by character name (case-insensitive partial match)"""
   name: String
+  
+  """Filter by character status (Alive, Dead, unknown)"""
   status: String
+  
+  """Filter by character species"""
   species: String
-  type: String
+  
+  """Filter by character gender (Male, Female, Genderless, unknown)"""
   gender: String
+  
+  """Page number for pagination (1-indexed)"""
   page: Int = 1
+  
+  """Number of items per page (max: 100)"""
   limit: Int = 20
 }
 
-type CharacterResponse {
+"""
+Paginated response for character queries
+"""
+type CharactersResponse {
+  """List of characters matching the filters"""
   characters: [Character!]!
+  
+  """Total number of characters matching the filters"""
   total: Int!
+  
+  """Current page number"""
   page: Int!
+  
+  """Total number of pages"""
   totalPages: Int!
+  
+  """Whether there is a next page"""
   hasNextPage: Boolean!
+  
+  """Whether there is a previous page"""
   hasPreviousPage: Boolean!
 }
 
+"""
+Query type for character-related operations
+"""
 type Query {
-  """
-  Search for Rick and Morty characters with optional filters
-  """
-  characters(filters: CharacterFilterInput): CharacterResponse!
-  
   """
   Get a single character by ID
   """
   character(id: ID!): Character
+  
+  """
+  Search for characters with optional filters and pagination
+  """
+  characters(filters: CharacterFilterInput): CharactersResponse!
 }

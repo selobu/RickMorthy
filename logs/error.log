@@ -1,0 +1,72 @@
+2025-12-08 12:08:06 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:06 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:06 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:16 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:16 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:16 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:31 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:31 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-08 12:08:31 [error]: Redis error: {
+  "service": "app",
+  "code": "ECONNREFUSED"
+}
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)

@@ -11,13 +11,12 @@ var __metadata = (this && this.__metadata) || function (k, v) {
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.CharacterService = void 0;
 const Character_1 = require("../database/models/Character");
-const types_1 = require("../graphql/schema/types");
 const rickmorty_api_service_1 = require("./rickmorty-api.service");
 const redis_1 = require("../cache/redis");
 const logger_1 = require("../utils/logger");
 const data_hash_1 = require("../utils/data-hash");
 const sequelize_1 = require("sequelize");
-const timing_1 = require("../decorators/timing");
+const decorators_1 = require("../decorators");
 class CharacterService {
     apiService;
     cacheService;
@@ -26,7 +25,7 @@ class CharacterService {
         this.cacheService = new redis_1.CacheService();
     }
     async searchCharacters(filters) {
-        const { name, status, species, type, gender, page = 1, limit = 20 } = filters;
+        const { name, status, species, type, gender, page, limit } = filters;
         const cacheKey = `characters:${JSON.stringify(filters)}`;
         const cachedResult = await this.cacheService.get(cacheKey);
         if (cachedResult) {
@@ -50,12 +49,14 @@ class CharacterService {
         if (gender && gender !== 'any') {
             where.gender = gender;
         }
-        const offset = (page - 1) * limit;
+        const pageNumber = page ?? 1;
+        const limitNumber = limit ?? 20;
+        const offset = (pageNumber - 1) * limitNumber;
         try {
             await Character_1.Character.ensureInitialized();
             const { count, rows } = await Character_1.Character.findAndCountAll({
                 where,
-                limit,
+                limit: limitNumber,
                 offset,
                 order: [['name', 'ASC']]
             });
@@ -63,10 +64,10 @@ class CharacterService {
             const result = {
                 characters,
                 total: count,
-                page,
-                totalPages: Math.ceil(count / limit),
-                hasNextPage: page * limit < count,
-                hasPreviousPage: page > 1
+                page: pageNumber,
+                totalPages: Math.ceil(count / limitNumber),
+                hasNextPage: pageNumber * limitNumber < count,
+                hasPreviousPage: pageNumber > 1
             };
             await this.cacheService.set(cacheKey, JSON.stringify(result), 300);
             return result;
@@ -248,8 +249,7 @@ class CharacterService {
     }
     mapToGraphQLType(character) {
         return {
-            id: character.id.toString(),
-            external_id: character.external_id.toString(),
+            id: character.external_id.toString(),
             name: character.name,
             status: character.status,
             species: character.species,
@@ -264,7 +264,7 @@ class CharacterService {
             image: character.image,
             episode: character.episode,
             url: character.url,
-            created: character.created
+            created: character.created.toISOString()
         };
     }
     async getCharacterStats() {
@@ -314,9 +314,9 @@ class CharacterService {
 }
 exports.CharacterService = CharacterService;
 __decorate([
-    (0, timing_1.timing)('CharacterService.searchCharacters'),
+    (0, decorators_1.timing)('CharacterService.searchCharacters'),
     __metadata("design:type", Function),
-    __metadata("design:paramtypes", [types_1.CharacterFilterInput]),
+    __metadata("design:paramtypes", [Object]),
     __metadata("design:returntype", Promise)
 ], CharacterService.prototype, "searchCharacters", null);
 //# sourceMappingURL=character.service.js.map

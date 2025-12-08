@@ -1,178 +1,49 @@
 "use strict";
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __exportStar = (this && this.__exportStar) || function(m, exports) {
+    for (var p in m) if (p !== "default" && !Object.prototype.hasOwnProperty.call(exports, p)) __createBinding(exports, m, p);
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.CharacterResponse = exports.CharacterFilterInput = exports.Character = exports.Location = void 0;
-const type_graphql_1 = require("type-graphql");
-let Location = class Location {
-    name;
-    url;
-};
-exports.Location = Location;
-__decorate([
-    (0, type_graphql_1.Field)(_type => String),
-    __metadata("design:type", String)
-], Location.prototype, "name", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => String),
-    __metadata("design:type", String)
-], Location.prototype, "url", void 0);
-exports.Location = Location = __decorate([
-    (0, type_graphql_1.ObjectType)()
-], Location);
-let Character = class Character {
-    id;
-    external_id;
-    name;
-    status;
-    species;
-    type;
-    gender;
-    origin;
-    location;
-    image;
-    episode;
-    url;
-    created;
-};
-exports.Character = Character;
-__decorate([
-    (0, type_graphql_1.Field)(_type => type_graphql_1.ID),
-    __metadata("design:type", String)
-], Character.prototype, "id", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => String),
-    __metadata("design:type", String)
-], Character.prototype, "external_id", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => String),
-    __metadata("design:type", String)
-], Character.prototype, "name", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => String),
-    __metadata("design:type", String)
-], Character.prototype, "status", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => String),
-    __metadata("design:type", String)
-], Character.prototype, "species", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => String, { nullable: true }),
-    __metadata("design:type", String)
-], Character.prototype, "type", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => String),
-    __metadata("design:type", String)
-], Character.prototype, "gender", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => Location, { nullable: true }),
-    __metadata("design:type", Object)
-], Character.prototype, "origin", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => Location, { nullable: true }),
-    __metadata("design:type", Object)
-], Character.prototype, "location", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => String),
-    __metadata("design:type", String)
-], Character.prototype, "image", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => [String]),
-    __metadata("design:type", Array)
-], Character.prototype, "episode", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => String),
-    __metadata("design:type", String)
-], Character.prototype, "url", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => String),
-    __metadata("design:type", Date)
-], Character.prototype, "created", void 0);
-exports.Character = Character = __decorate([
-    (0, type_graphql_1.ObjectType)()
-], Character);
-let CharacterFilterInput = class CharacterFilterInput {
-    name;
-    status;
-    species;
-    type;
-    gender;
-    page;
-    limit;
-};
-exports.CharacterFilterInput = CharacterFilterInput;
-__decorate([
-    (0, type_graphql_1.Field)(_type => String, { nullable: true }),
-    __metadata("design:type", String)
-], CharacterFilterInput.prototype, "name", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => String, { nullable: true }),
-    __metadata("design:type", String)
-], CharacterFilterInput.prototype, "status", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => String, { nullable: true }),
-    __metadata("design:type", String)
-], CharacterFilterInput.prototype, "species", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => String, { nullable: true }),
-    __metadata("design:type", String)
-], CharacterFilterInput.prototype, "type", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => String, { nullable: true }),
-    __metadata("design:type", String)
-], CharacterFilterInput.prototype, "gender", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => type_graphql_1.Int, { nullable: true, defaultValue: 1 }),
-    __metadata("design:type", Number)
-], CharacterFilterInput.prototype, "page", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => type_graphql_1.Int, { nullable: true, defaultValue: 20 }),
-    __metadata("design:type", Number)
-], CharacterFilterInput.prototype, "limit", void 0);
-exports.CharacterFilterInput = CharacterFilterInput = __decorate([
-    (0, type_graphql_1.InputType)()
-], CharacterFilterInput);
-let CharacterResponse = class CharacterResponse {
-    characters;
-    total;
-    page;
-    totalPages;
-    hasNextPage;
-    hasPreviousPage;
-};
-exports.CharacterResponse = CharacterResponse;
-__decorate([
-    (0, type_graphql_1.Field)(_type => [Character]),
-    __metadata("design:type", Array)
-], CharacterResponse.prototype, "characters", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => type_graphql_1.Int),
-    __metadata("design:type", Number)
-], CharacterResponse.prototype, "total", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => type_graphql_1.Int),
-    __metadata("design:type", Number)
-], CharacterResponse.prototype, "page", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => type_graphql_1.Int),
-    __metadata("design:type", Number)
-], CharacterResponse.prototype, "totalPages", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => Boolean),
-    __metadata("design:type", Boolean)
-], CharacterResponse.prototype, "hasNextPage", void 0);
-__decorate([
-    (0, type_graphql_1.Field)(_type => Boolean),
-    __metadata("design:type", Boolean)
-], CharacterResponse.prototype, "hasPreviousPage", void 0);
-exports.CharacterResponse = CharacterResponse = __decorate([
-    (0, type_graphql_1.ObjectType)()
-], CharacterResponse);
+exports.characterModelToGraphQL = characterModelToGraphQL;
+__exportStar(require("../generated/types"), exports);
+function characterModelToGraphQL(character) {
+    return {
+        id: character.id.toString(),
+        external_id: character.external_id.toString(),
+        name: character.name,
+        status: character.status,
+        species: character.species,
+        type: character.type,
+        gender: character.gender,
+        origin_name: character.origin_name,
+        origin_url: character.origin_url,
+        location_name: character.location_name,
+        location_url: character.location_url,
+        image: character.image,
+        episode: character.episode,
+        url: character.url,
+        created: character.created.toISOString(),
+        last_sync_at: character.last_sync_at?.toISOString() || null,
+        sync_version: character.sync_version,
+        data_hash: character.data_hash,
+        origin: character.origin_name && character.origin_name !== 'unknown' ? {
+            name: character.origin_name,
+            url: character.origin_url
+        } : null,
+        location: character.location_name && character.location_name !== 'unknown' ? {
+            name: character.location_name,
+            url: character.location_url
+        } : null
+    };
+}
 //# sourceMappingURL=types.js.map
