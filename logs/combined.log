@@ -1,241 +1,121 @@
-2025-12-08 12:07:15 [warn]: Failed to load API documentation: ENOENT: no such file or directory, open 'C:\Users\selob\Proyectos\RickMorthy\dist\docs\openapi.yaml' {
-  "service": "app",
-  "errno": -4058,
-  "code": "ENOENT",
-  "syscall": "open",
-  "path": "C:\\Users\\selob\\Proyectos\\RickMorthy\\dist\\docs\\openapi.yaml"
-}
-Error: ENOENT: no such file or directory, open 'C:\Users\selob\Proyectos\RickMorthy\dist\docs\openapi.yaml'
-    at Object.readFileSync (node:fs:440:20)
-    at createApp (C:\Users\selob\Proyectos\RickMorthy\dist\app.js:45:45)
-    at C:\Users\selob\Proyectos\RickMorthy\dist\app.js:111:31
-    at Object.<anonymous> (C:\Users\selob\Proyectos\RickMorthy\dist\app.js:122:7)
-    at Module._compile (node:internal/modules/cjs/loader:1760:14)
-    at Module._extensions..js (node:internal/modules/cjs/loader:1893:10)
-    at Module.load (node:internal/modules/cjs/loader:1480:32)
-    at Module._load (node:internal/modules/cjs/loader:1299:12)
-    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
-    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
-2025-12-08 12:07:15 [info]: Connecting to database... {
-  "service": "app"
-}
-2025-12-08 12:07:16 [debug]: Executing (default): SELECT 1+1 AS result {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Database connection established successfully {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Database connected successfully {
-  "service": "app"
-}
-2025-12-08 12:07:16 [debug]: Executing (default): SELECT 1+1 AS result {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Database models synchronized {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Connecting to Redis... {
-  "service": "app"
-}
-2025-12-08 12:07:16 [debug]: Redis connecting... {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Redis ready {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Redis connected successfully {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Redis connected successfully {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Building GraphQL schema... {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Setting up GraphQL server... {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: GraphQL server ready at http://localhost:4000/graphql {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Starting cron jobs... {
+2025-12-08 12:31:28 [info]: API documentation available at /api-docs {
   "service": "app"
-}
-2025-12-08 12:07:16 [info]: Server starting on port 4000 {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: GraphQL schema built successfully {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Starting all scheduled jobs {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Character sync job scheduled (every 12 hours at 00:00 and 12:00 UTC) {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Cache cleanup job scheduled (every 6 hours at minute 30) {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Health check job scheduled (every hour at minute 15) {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Started 3 scheduled jobs {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Cron jobs started via startCronJobs function {
-  "service": "app"
-}
-2025-12-08 12:07:16 [debug]: Redis connecting... {
-  "service": "app"
-}
-2025-12-08 12:07:16 [debug]: Redis connecting... {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Redis ready {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Redis connected successfully {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Redis ready {
-  "service": "app"
-}
-2025-12-08 12:07:16 [info]: Redis connected successfully {
-  "service": "app"
-}
-2025-12-08 12:07:39 [warn]: Failed to load API documentation: ENOENT: no such file or directory, open 'C:\Users\selob\Proyectos\RickMorthy\dist\docs\openapi.yaml' {
-  "service": "app",
-  "errno": -4058,
-  "code": "ENOENT",
-  "syscall": "open",
-  "path": "C:\\Users\\selob\\Proyectos\\RickMorthy\\dist\\docs\\openapi.yaml"
 }
-Error: ENOENT: no such file or directory, open 'C:\Users\selob\Proyectos\RickMorthy\dist\docs\openapi.yaml'
-    at Object.readFileSync (node:fs:440:20)
-    at createApp (C:\Users\selob\Proyectos\RickMorthy\dist\app.js:45:45)
-    at C:\Users\selob\Proyectos\RickMorthy\dist\app.js:111:31
-    at Object.<anonymous> (C:\Users\selob\Proyectos\RickMorthy\dist\app.js:122:7)
-    at Module._compile (node:internal/modules/cjs/loader:1760:14)
-    at Module._extensions..js (node:internal/modules/cjs/loader:1893:10)
-    at Module.load (node:internal/modules/cjs/loader:1480:32)
-    at Module._load (node:internal/modules/cjs/loader:1299:12)
-    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
-    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
-2025-12-08 12:07:39 [info]: Connecting to database... {
+2025-12-08 12:31:28 [info]: Connecting to database... {
   "service": "app"
 }
-2025-12-08 12:07:39 [debug]: Executing (default): SELECT 1+1 AS result {
+2025-12-08 12:31:29 [debug]: Executing (default): SELECT 1+1 AS result {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Database connection established successfully {
+2025-12-08 12:31:29 [info]: Database connection established successfully {
   "service": "app"
 }
-2025-12-08 12:07:39 [debug]: Executing (default): SELECT 1+1 AS result {
+2025-12-08 12:31:29 [debug]: Executing (default): SELECT 1+1 AS result {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Database connected successfully {
+2025-12-08 12:31:29 [info]: Database connected successfully {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Database models synchronized {
+2025-12-08 12:31:29 [info]: Database models synchronized {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Connecting to Redis... {
+2025-12-08 12:31:29 [info]: Connecting to Redis... {
   "service": "app"
 }
-2025-12-08 12:07:39 [debug]: Redis connecting... {
+2025-12-08 12:31:29 [debug]: Redis connecting... {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Redis ready {
+2025-12-08 12:31:29 [info]: Redis ready {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Redis connected successfully {
+2025-12-08 12:31:29 [info]: Redis connected successfully {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Redis connected successfully {
+2025-12-08 12:31:29 [info]: Redis connected successfully {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Building GraphQL schema... {
+2025-12-08 12:31:29 [info]: Building GraphQL schema... {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Setting up GraphQL server... {
+2025-12-08 12:31:29 [info]: Setting up GraphQL server... {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: GraphQL server ready at http://localhost:4000/graphql {
+2025-12-08 12:31:29 [info]: GraphQL server ready at http://localhost:4000/graphql {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Starting cron jobs... {
+2025-12-08 12:31:29 [info]: Starting cron jobs... {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Server starting on port 4000 {
+2025-12-08 12:31:29 [info]: Server starting on port 4000 {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: GraphQL schema built successfully {
+2025-12-08 12:31:29 [info]: GraphQL schema built successfully {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Starting all scheduled jobs {
+2025-12-08 12:31:29 [info]: Starting all scheduled jobs {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Character sync job scheduled (every 12 hours at 00:00 and 12:00 UTC) {
+2025-12-08 12:31:29 [info]: Character sync job scheduled (every 12 hours at 00:00 and 12:00 UTC) {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Cache cleanup job scheduled (every 6 hours at minute 30) {
+2025-12-08 12:31:29 [info]: Cache cleanup job scheduled (every 6 hours at minute 30) {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Health check job scheduled (every hour at minute 15) {
+2025-12-08 12:31:29 [info]: Health check job scheduled (every hour at minute 15) {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Started 3 scheduled jobs {
+2025-12-08 12:31:29 [info]: Started 3 scheduled jobs {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Cron jobs started via startCronJobs function {
+2025-12-08 12:31:29 [info]: Cron jobs started via startCronJobs function {
   "service": "app"
 }
-2025-12-08 12:07:39 [debug]: Redis connecting... {
+2025-12-08 12:31:29 [debug]: Redis connecting... {
   "service": "app"
 }
-2025-12-08 12:07:39 [debug]: Redis connecting... {
+2025-12-08 12:31:29 [debug]: Redis connecting... {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Redis ready {
+2025-12-08 12:31:29 [info]: Redis ready {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Redis connected successfully {
+2025-12-08 12:31:29 [info]: Redis connected successfully {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Redis ready {
+2025-12-08 12:31:29 [info]: Redis ready {
   "service": "app"
 }
-2025-12-08 12:07:39 [info]: Redis connected successfully {
+2025-12-08 12:31:29 [info]: Redis connected successfully {
   "service": "app"
 }
-2025-12-08 12:08:01 [warn]: Redis reconnecting attempt 1, delay: 5000ms {
+2025-12-08 12:32:07 [warn]: Redis reconnecting attempt 1, delay: 5000ms {
   "service": "app"
 }
-2025-12-08 12:08:01 [warn]: Redis connection closed {
+2025-12-08 12:32:07 [warn]: Redis connection closed {
   "service": "app"
 }
-2025-12-08 12:08:01 [info]: Redis reconnecting... {
+2025-12-08 12:32:07 [info]: Redis reconnecting... {
   "service": "app"
 }
-2025-12-08 12:08:01 [warn]: Redis reconnecting attempt 1, delay: 5000ms {
+2025-12-08 12:32:07 [warn]: Redis reconnecting attempt 1, delay: 5000ms {
   "service": "app"
 }
-2025-12-08 12:08:01 [warn]: Redis connection closed {
+2025-12-08 12:32:07 [warn]: Redis connection closed {
   "service": "app"
 }
-2025-12-08 12:08:01 [info]: Redis reconnecting... {
+2025-12-08 12:32:07 [info]: Redis reconnecting... {
   "service": "app"
 }
-2025-12-08 12:08:01 [warn]: Redis reconnecting attempt 1, delay: 5000ms {
+2025-12-08 12:32:07 [warn]: Redis reconnecting attempt 1, delay: 5000ms {
   "service": "app"
 }
-2025-12-08 12:08:01 [warn]: Redis connection closed {
+2025-12-08 12:32:07 [warn]: Redis connection closed {
   "service": "app"
 }
-2025-12-08 12:08:01 [info]: Redis reconnecting... {
+2025-12-08 12:32:07 [info]: Redis reconnecting... {
   "service": "app"
 }
-2025-12-08 12:08:06 [error]: Redis error: {
+2025-12-08 12:32:12 [error]: Redis error: {
   "service": "app",
   "code": "ECONNREFUSED"
 }
@@ -243,7 +123,7 @@ AggregateError [ECONNREFUSED]:
     at internalConnectMultiple (node:net:1134:18)
     at afterConnectMultiple (node:net:1715:7)
     at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
-2025-12-08 12:08:06 [error]: Redis error: {
+2025-12-08 12:32:12 [error]: Redis error: {
   "service": "app",
   "code": "ECONNREFUSED"
 }
@@ -251,25 +131,25 @@ AggregateError [ECONNREFUSED]:
     at internalConnectMultiple (node:net:1134:18)
     at afterConnectMultiple (node:net:1715:7)
     at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
-2025-12-08 12:08:06 [warn]: Redis reconnecting attempt 2, delay: 10000ms {
+2025-12-08 12:32:12 [warn]: Redis reconnecting attempt 2, delay: 10000ms {
   "service": "app"
 }
-2025-12-08 12:08:06 [warn]: Redis connection closed {
+2025-12-08 12:32:12 [warn]: Redis connection closed {
   "service": "app"
 }
-2025-12-08 12:08:06 [info]: Redis reconnecting... {
+2025-12-08 12:32:12 [info]: Redis reconnecting... {
   "service": "app"
 }
-2025-12-08 12:08:06 [warn]: Redis reconnecting attempt 2, delay: 10000ms {
+2025-12-08 12:32:12 [warn]: Redis reconnecting attempt 2, delay: 10000ms {
   "service": "app"
 }
-2025-12-08 12:08:06 [warn]: Redis connection closed {
+2025-12-08 12:32:12 [warn]: Redis connection closed {
   "service": "app"
 }
-2025-12-08 12:08:06 [info]: Redis reconnecting... {
+2025-12-08 12:32:12 [info]: Redis reconnecting... {
   "service": "app"
 }
-2025-12-08 12:08:06 [error]: Redis error: {
+2025-12-08 12:32:12 [error]: Redis error: {
   "service": "app",
   "code": "ECONNREFUSED"
 }
@@ -277,132 +157,465 @@ AggregateError [ECONNREFUSED]:
     at internalConnectMultiple (node:net:1134:18)
     at afterConnectMultiple (node:net:1715:7)
     at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
-2025-12-08 12:08:06 [warn]: Redis reconnecting attempt 2, delay: 10000ms {
+2025-12-08 12:32:12 [warn]: Redis reconnecting attempt 2, delay: 10000ms {
   "service": "app"
 }
-2025-12-08 12:08:06 [warn]: Redis connection closed {
+2025-12-08 12:32:12 [warn]: Redis connection closed {
   "service": "app"
 }
-2025-12-08 12:08:06 [info]: Redis reconnecting... {
+2025-12-08 12:32:12 [info]: Redis reconnecting... {
   "service": "app"
 }
-2025-12-08 12:08:16 [error]: Redis error: {
+2025-12-08 12:32:22 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:32:22 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:32:22 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:32:22 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:32:22 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:32:22 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:46:58 [info]: API documentation available at /api-docs {
+  "service": "app"
+}
+2025-12-08 12:46:58 [info]: Connecting to database... {
+  "service": "app"
+}
+2025-12-08 12:46:58 [debug]: Executing (default): SELECT 1+1 AS result {
+  "service": "app"
+}
+2025-12-08 12:46:58 [info]: Database connected successfully {
+  "service": "app"
+}
+2025-12-08 12:46:58 [info]: Database connection established successfully {
+  "service": "app"
+}
+2025-12-08 12:46:58 [debug]: Executing (default): SELECT 1+1 AS result {
+  "service": "app"
+}
+2025-12-08 12:46:58 [info]: Database models synchronized {
+  "service": "app"
+}
+2025-12-08 12:46:58 [info]: Connecting to Redis... {
+  "service": "app"
+}
+2025-12-08 12:46:58 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:46:58 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:46:58 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:46:58 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:46:58 [info]: Building GraphQL schema... {
+  "service": "app"
+}
+2025-12-08 12:46:58 [info]: Setting up GraphQL server... {
+  "service": "app"
+}
+2025-12-08 12:46:59 [info]: GraphQL server ready at http://localhost:4000/graphql {
+  "service": "app"
+}
+2025-12-08 12:46:59 [info]: Starting cron jobs... {
+  "service": "app"
+}
+2025-12-08 12:46:59 [info]: Server starting on port 4000 {
+  "service": "app"
+}
+2025-12-08 12:46:59 [info]: GraphQL schema built successfully {
+  "service": "app"
+}
+2025-12-08 12:46:59 [info]: Starting all scheduled jobs {
+  "service": "app"
+}
+2025-12-08 12:46:59 [info]: Character sync job scheduled (every 12 hours at 00:00 and 12:00 UTC) {
+  "service": "app"
+}
+2025-12-08 12:46:59 [info]: Cache cleanup job scheduled (every 6 hours at minute 30) {
+  "service": "app"
+}
+2025-12-08 12:46:59 [info]: Health check job scheduled (every hour at minute 15) {
+  "service": "app"
+}
+2025-12-08 12:46:59 [info]: Started 3 scheduled jobs {
+  "service": "app"
+}
+2025-12-08 12:46:59 [info]: Cron jobs started via startCronJobs function {
+  "service": "app"
+}
+2025-12-08 12:46:59 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:46:59 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:46:59 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:46:59 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:46:59 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:46:59 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: API documentation available at /api-docs {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Connecting to database... {
+  "service": "app"
+}
+2025-12-08 12:50:39 [debug]: Executing (default): SELECT 1+1 AS result {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Database connection established successfully {
+  "service": "app"
+}
+2025-12-08 12:50:39 [debug]: Executing (default): SELECT 1+1 AS result {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Database connected successfully {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Database models synchronized {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Connecting to Redis... {
+  "service": "app"
+}
+2025-12-08 12:50:39 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Building GraphQL schema... {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Setting up GraphQL server... {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: GraphQL server ready at http://localhost:4000/graphql {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Starting cron jobs... {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Server starting on port 4000 {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: GraphQL schema built successfully {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Starting all scheduled jobs {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Character sync job scheduled (every 12 hours at 00:00 and 12:00 UTC) {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Cache cleanup job scheduled (every 6 hours at minute 30) {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Health check job scheduled (every hour at minute 15) {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Started 3 scheduled jobs {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Cron jobs started via startCronJobs function {
+  "service": "app"
+}
+2025-12-08 12:50:39 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:50:39 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:50:39 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:53:31 [info]: API documentation available at /api-docs {
+  "service": "app"
+}
+2025-12-08 12:53:31 [info]: Connecting to database... {
+  "service": "app"
+}
+2025-12-08 12:53:44 [debug]: Executing (default): SELECT 1+1 AS result {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Database connected successfully {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Database connection established successfully {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Connecting to Redis... {
+  "service": "app"
+}
+2025-12-08 12:53:44 [debug]: Executing (default): SELECT 1+1 AS result {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Database models synchronized {
+  "service": "app"
+}
+2025-12-08 12:53:44 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Building GraphQL schema... {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Setting up GraphQL server... {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: GraphQL server ready at http://localhost:4000/graphql {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Starting cron jobs... {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Server starting on port 4000 {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: GraphQL schema built successfully {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Starting all scheduled jobs {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Character sync job scheduled (every 12 hours at 00:00 and 12:00 UTC) {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Cache cleanup job scheduled (every 6 hours at minute 30) {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Health check job scheduled (every hour at minute 15) {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Started 3 scheduled jobs {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Cron jobs started via startCronJobs function {
+  "service": "app"
+}
+2025-12-08 12:53:44 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:53:44 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:53:44 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:54:08 [info]: API documentation available at /api-docs {
+  "service": "app"
+}
+2025-12-08 12:54:08 [info]: Connecting to database... {
+  "service": "app"
+}
+2025-12-08 12:54:09 [debug]: Executing (default): SELECT 1+1 AS result {
+  "service": "app"
+}
+2025-12-08 12:54:09 [info]: Database connection established successfully {
+  "service": "app"
+}
+2025-12-08 12:54:09 [debug]: Executing (default): SELECT 1+1 AS result {
+  "service": "app"
+}
+2025-12-08 12:54:09 [info]: Database connected successfully {
+  "service": "app"
+}
+2025-12-08 12:54:09 [info]: Database models synchronized {
+  "service": "app"
+}
+2025-12-08 12:54:09 [info]: Connecting to Redis... {
+  "service": "app"
+}
+2025-12-08 12:54:09 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:54:09 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:54:09 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:54:10 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:54:10 [info]: Building GraphQL schema... {
+  "service": "app"
+}
+2025-12-08 12:56:25 [info]: API documentation available at /api-docs {
+  "service": "app"
+}
+2025-12-08 12:56:25 [info]: Connecting to database... {
+  "service": "app"
+}
+2025-12-08 12:56:25 [debug]: Executing (default): SELECT 1+1 AS result {
+  "service": "app"
+}
+2025-12-08 12:56:25 [info]: Database connection established successfully {
+  "service": "app"
+}
+2025-12-08 12:56:25 [debug]: Executing (default): SELECT 1+1 AS result {
+  "service": "app"
+}
+2025-12-08 12:56:25 [info]: Database connected successfully {
+  "service": "app"
+}
+2025-12-08 12:56:25 [info]: Database models synchronized {
+  "service": "app"
+}
+2025-12-08 12:56:25 [info]: Connecting to Redis... {
+  "service": "app"
+}
+2025-12-08 12:56:25 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:56:25 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:56:25 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:56:26 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:56:26 [info]: Building GraphQL schema... {
+  "service": "app"
+}
+2025-12-08 12:56:26 [info]: Setting up GraphQL server... {
+  "service": "app"
+}
+2025-12-08 12:56:26 [info]: GraphQL server ready at http://localhost:4000/graphql {
+  "service": "app"
+}
+2025-12-08 12:56:26 [info]: Starting cron jobs... {
+  "service": "app"
+}
+2025-12-08 12:56:26 [info]: Server starting on port 4000 {
+  "service": "app"
+}
+2025-12-08 12:56:26 [info]: GraphQL schema built successfully {
+  "service": "app"
+}
+2025-12-08 12:56:26 [info]: Starting all scheduled jobs {
+  "service": "app"
+}
+2025-12-08 12:56:26 [info]: Character sync job scheduled (every 12 hours at 00:00 and 12:00 UTC) {
+  "service": "app"
+}
+2025-12-08 12:56:26 [info]: Cache cleanup job scheduled (every 6 hours at minute 30) {
+  "service": "app"
+}
+2025-12-08 12:56:26 [info]: Health check job scheduled (every hour at minute 15) {
+  "service": "app"
+}
+2025-12-08 12:56:26 [info]: Started 3 scheduled jobs {
+  "service": "app"
+}
+2025-12-08 12:56:26 [info]: Cron jobs started via startCronJobs function {
+  "service": "app"
+}
+2025-12-08 12:56:27 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:56:27 [debug]: Redis connecting... {
+  "service": "app"
+}
+2025-12-08 12:56:27 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:56:27 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:56:27 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-08 12:56:27 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-08 12:56:27 [info]: Request started: GET /graphql from ::1 {
+  "service": "app"
+}
+2025-12-08 12:56:27 [info]: Request completed: GET /graphql 200 0b 18ms {
   "service": "app",
-  "code": "ECONNREFUSED"
+  "method": "GET",
+  "url": "/graphql",
+  "status": 200,
+  "duration": 18,
+  "contentLength": "0",
+  "ip": "::1"
 }
-AggregateError [ECONNREFUSED]: 
-    at internalConnectMultiple (node:net:1134:18)
-    at afterConnectMultiple (node:net:1715:7)
-    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
-2025-12-08 12:08:16 [error]: Redis error: {
+2025-12-08 12:56:32 [info]: Request started: GET / from ::1 {
+  "service": "app"
+}
+2025-12-08 12:56:32 [warn]: Request completed: GET / 404 139b 4ms {
   "service": "app",
-  "code": "ECONNREFUSED"
+  "method": "GET",
+  "url": "/",
+  "status": 404,
+  "duration": 4,
+  "contentLength": 139,
+  "ip": "::1"
 }
-AggregateError [ECONNREFUSED]: 
-    at internalConnectMultiple (node:net:1134:18)
-    at afterConnectMultiple (node:net:1715:7)
-    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
-2025-12-08 12:08:16 [error]: Redis error: {
+2025-12-08 12:56:38 [info]: Request started: GET /graphql from ::1 {
+  "service": "app"
+}
+2025-12-08 12:56:38 [info]: Request completed: GET /graphql 200 0b 5ms {
   "service": "app",
-  "code": "ECONNREFUSED"
-}
-AggregateError [ECONNREFUSED]: 
-    at internalConnectMultiple (node:net:1134:18)
-    at afterConnectMultiple (node:net:1715:7)
-    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
-2025-12-08 12:08:16 [warn]: Redis reconnecting attempt 3, delay: 15000ms {
-  "service": "app"
-}
-2025-12-08 12:08:16 [warn]: Redis connection closed {
-  "service": "app"
-}
-2025-12-08 12:08:16 [info]: Redis reconnecting... {
-  "service": "app"
-}
-2025-12-08 12:08:16 [warn]: Redis reconnecting attempt 3, delay: 15000ms {
-  "service": "app"
-}
-2025-12-08 12:08:16 [warn]: Redis connection closed {
-  "service": "app"
-}
-2025-12-08 12:08:16 [info]: Redis reconnecting... {
-  "service": "app"
-}
-2025-12-08 12:08:16 [warn]: Redis reconnecting attempt 3, delay: 15000ms {
-  "service": "app"
-}
-2025-12-08 12:08:16 [warn]: Redis connection closed {
-  "service": "app"
-}
-2025-12-08 12:08:16 [info]: Redis reconnecting... {
-  "service": "app"
-}
-2025-12-08 12:08:31 [error]: Redis error: {
-  "service": "app",
-  "code": "ECONNREFUSED"
-}
-AggregateError [ECONNREFUSED]: 
-    at internalConnectMultiple (node:net:1134:18)
-    at afterConnectMultiple (node:net:1715:7)
-    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
-2025-12-08 12:08:31 [error]: Redis error: {
-  "service": "app",
-  "code": "ECONNREFUSED"
-}
-AggregateError [ECONNREFUSED]: 
-    at internalConnectMultiple (node:net:1134:18)
-    at afterConnectMultiple (node:net:1715:7)
-    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
-2025-12-08 12:08:31 [warn]: Redis reconnecting attempt 4, delay: 20000ms {
-  "service": "app"
-}
-2025-12-08 12:08:31 [warn]: Redis connection closed {
-  "service": "app"
-}
-2025-12-08 12:08:31 [info]: Redis reconnecting... {
-  "service": "app"
-}
-2025-12-08 12:08:31 [warn]: Redis reconnecting attempt 4, delay: 20000ms {
-  "service": "app"
-}
-2025-12-08 12:08:31 [warn]: Redis connection closed {
-  "service": "app"
-}
-2025-12-08 12:08:31 [info]: Redis reconnecting... {
-  "service": "app"
-}
-2025-12-08 12:08:31 [error]: Redis error: {
-  "service": "app",
-  "code": "ECONNREFUSED"
-}
-AggregateError [ECONNREFUSED]: 
-    at internalConnectMultiple (node:net:1134:18)
-    at afterConnectMultiple (node:net:1715:7)
-    at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
-2025-12-08 12:08:31 [warn]: Redis reconnecting attempt 4, delay: 20000ms {
-  "service": "app"
-}
-2025-12-08 12:08:31 [warn]: Redis connection closed {
-  "service": "app"
-}
-2025-12-08 12:08:31 [info]: Redis reconnecting... {
-  "service": "app"
-}
-2025-12-08 12:08:51 [debug]: Redis connecting... {
-  "service": "app"
-}
-2025-12-08 12:08:51 [debug]: Redis connecting... {
-  "service": "app"
-}
-2025-12-08 12:08:51 [debug]: Redis connecting... {
-  "service": "app"
-}
-2025-12-08 12:08:51 [info]: Redis ready {
-  "service": "app"
-}
-2025-12-08 12:08:51 [info]: Redis ready {
-  "service": "app"
-}
-2025-12-08 12:08:51 [info]: Redis ready {
-  "service": "app"
+  "method": "GET",
+  "url": "/graphql",
+  "status": 200,
+  "duration": 5,
+  "contentLength": "0",
+  "ip": "::1"
 }
