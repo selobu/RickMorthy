@@ -15,7 +15,7 @@ class AppError extends Error {
     }
 }
 exports.AppError = AppError;
-function errorHandler(err, req, res, next) {
+function errorHandler(err, req, res, _next) {
     let statusCode = 500;
     let message = 'Internal server error';
     let isOperational = false;

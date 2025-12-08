@@ -27,7 +27,7 @@ export class Character {
   species!: string;
 
   @Field(_type =>  String, { nullable: true })
-  type?: string;
+  type?: string; // ?: optional
 
   @Field(_type =>  String)
   gender!: string;

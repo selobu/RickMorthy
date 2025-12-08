@@ -1,3 +1,4 @@
+import { SyncStats } from '../services/character.service';
 export declare class Scheduler {
     private characterService;
     private cacheService;
@@ -8,7 +9,7 @@ export declare class Scheduler {
     private startCacheCleanupJob;
     private startHealthCheckJob;
     private checkExternalApiHealth;
-    startManualCharacterSync(): Promise<void>;
+    startManualCharacterSync(): Promise<SyncStats>;
     startManualCacheCleanup(): Promise<number>;
     getJobStatus(): Array<{
         name: string;

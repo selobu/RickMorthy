@@ -16,6 +16,14 @@ let Location = class Location {
     url;
 };
 exports.Location = Location;
+__decorate([
+    (0, type_graphql_1.Field)(_type => String),
+    __metadata("design:type", String)
+], Location.prototype, "name", void 0);
+__decorate([
+    (0, type_graphql_1.Field)(_type => String),
+    __metadata("design:type", String)
+], Location.prototype, "url", void 0);
 exports.Location = Location = __decorate([
     (0, type_graphql_1.ObjectType)()
 ], Location);
@@ -40,9 +48,29 @@ __decorate([
     __metadata("design:type", String)
 ], Character.prototype, "id", void 0);
 __decorate([
+    (0, type_graphql_1.Field)(_type => String),
+    __metadata("design:type", String)
+], Character.prototype, "external_id", void 0);
+__decorate([
+    (0, type_graphql_1.Field)(_type => String),
+    __metadata("design:type", String)
+], Character.prototype, "name", void 0);
+__decorate([
+    (0, type_graphql_1.Field)(_type => String),
+    __metadata("design:type", String)
+], Character.prototype, "status", void 0);
+__decorate([
+    (0, type_graphql_1.Field)(_type => String),
+    __metadata("design:type", String)
+], Character.prototype, "species", void 0);
+__decorate([
     (0, type_graphql_1.Field)(_type => String, { nullable: true }),
     __metadata("design:type", String)
 ], Character.prototype, "type", void 0);
+__decorate([
+    (0, type_graphql_1.Field)(_type => String),
+    __metadata("design:type", String)
+], Character.prototype, "gender", void 0);
 __decorate([
     (0, type_graphql_1.Field)(_type => Location, { nullable: true }),
     __metadata("design:type", Object)
@@ -51,6 +79,10 @@ __decorate([
     (0, type_graphql_1.Field)(_type => Location, { nullable: true }),
     __metadata("design:type", Object)
 ], Character.prototype, "location", void 0);
+__decorate([
+    (0, type_graphql_1.Field)(_type => String),
+    __metadata("design:type", String)
+], Character.prototype, "image", void 0);
 __decorate([
     (0, type_graphql_1.Field)(_type => [String]),
     __metadata("design:type", Array)

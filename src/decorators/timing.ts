@@ -9,7 +9,7 @@
  */
 export function timing(label?: string): MethodDecorator {
   return function (
-    target: Object,
+    _target: Object,
     propertyKey: string | symbol,
     descriptor: PropertyDescriptor
   ) {
@@ -74,7 +74,7 @@ export function timing(label?: string): MethodDecorator {
  * @returns Class decorator
  */
 export function timingAll(labelPrefix?: string): ClassDecorator {
-  return function <T extends { new (...args: any[]): {} }>(constructor: T) {
+  return function <TFunction extends Function>(constructor: TFunction): TFunction {
     const prototype = constructor.prototype;
     
     // Get all method names from the prototype
