@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "nodemon",
     "dev:docker": "tsc --watch & nodemon --watch dist --exec 'node dist/app.js'",
-    "build": "tsc",
+    "build": "tsc && node scripts/copy-assets.js",
     "start": "node dist/app.js",
     "test": "jest",
     "test:unit": "jest --testPathPattern=unit",
@@ -20,7 +20,9 @@
     "seed": "ts-node src/database/seed.ts",
     "type-check": "tsc --noEmit",
     "generate": "graphql-codegen",
-    "generate:watch": "graphql-codegen --watch"
+    "generate:watch": "graphql-codegen --watch",
+    "docs:generate": "ts-node src/utils/generate-openapi.ts",
+    "docs:watch": "nodemon --watch src/graphql/schema/*.graphql --ext graphql --exec npm run docs:generate"
   },
   "keywords": [
     "graphql",

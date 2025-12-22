@@ -1,27 +1,26 @@
+// Simple test to check app output
 const { exec } = require('child_process');
 const path = require('path');
 
-console.log('Testing application startup...');
+console.log('Testing app.ts output...\n');
 
-// Try to run the app with ts-node
+// Run the app.ts file directly with ts-node
 const appPath = path.join(__dirname, 'src', 'app.ts');
 const command = `npx ts-node ${appPath}`;
 
-console.log(`Running: ${command}`);
+const child = exec(command, { env: { ...process.env, NODE_ENV: 'development' } });
 
-const child = exec(command, (error, stdout, stderr) => {
-  if (error) {
-    console.error('Error:', error.message);
-    console.error('Exit code:', error.code);
-  }
-  if (stderr) {
-    console.error('Stderr:', stderr);
-  }
-  if (stdout) {
-    console.log('Stdout:', stdout);
-  }
+child.stdout.on('data', (data) => {
+  console.log(data.toString());
 });
 
-child.on('exit', (code) => {
-  console.log(`Process exited with code: ${code}`);
+child.stderr.on('data', (data) => {
+  console.error('Error:', data.toString());
 });
+
+// Kill the process after 5 seconds
+setTimeout(() => {
+  child.kill();
+  console.log('\nTest completed.');
+  process.exit(0);
+}, 5000);

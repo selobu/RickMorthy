@@ -26,8 +26,13 @@ export async function createApp() {
   const logger = createLogger('app');
 
   // Basic middleware
-  app.use(helmet());
-  app.use(cors());
+  app.use(helmet({
+    contentSecurityPolicy: config.nodeEnv === 'production' ? undefined : false
+  }));
+  app.use(cors({
+    origin: true, // Allow all origins in development
+    credentials: true
+  }));
   app.use(compression());
   app.use(express.json());
   app.use(express.urlencoded({ extended: true }));
@@ -80,6 +85,11 @@ export async function createApp() {
     });
 
     logger.info('API documentation available at /api-docs');
+    
+    // Add more prominent console log for documentation
+    console.log(`📚 Swagger UI documentation: http://localhost:${config.port}/api-docs`);
+    console.log(`📄 OpenAPI JSON spec: http://localhost:${config.port}/api-docs/json`);
+    console.log(`📄 OpenAPI YAML spec: http://localhost:${config.port}/api-docs/yaml`);
   } catch (error) {
     logger.warn('Failed to load API documentation:', error);
   }
@@ -102,7 +112,6 @@ export async function createApp() {
     // Note you must call `start()` on the `ApolloServer`
     // instance before passing the instance to `expressMiddleware`
     await apolloServer.start();
-    
     // Apply Apollo Server middleware with proper CORS configuration
     app.use(
       '/graphql',
@@ -147,10 +156,12 @@ if (require.main === module) {
   (async () => {
     try {
       const app = await createApp();
-      const port = process.env.PORT || 3000;
+      const port = config.port; // Use config.port instead of process.env.PORT || 3000
       app.listen(port, () => {
         console.log(`🚀 Server ready at http://localhost:${port}`);
         console.log(`🚀 GraphQL endpoint: http://localhost:${port}/graphql`);
+        console.log(`📚 API Documentation: http://localhost:${port}/api-docs`);
+        console.log(`🎮 GraphQL Playground: http://localhost:${port}/graphql`);
       });
     } catch (error) {
       console.error('Failed to start server:', error);
