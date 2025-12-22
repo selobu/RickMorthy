@@ -1,0 +1,247 @@
+openapi: 3.0.0
+info:
+  title: Rick and Morty Character Search API
+  description: |-
+    Auto-generated from GraphQL schema
+
+    **Available GraphQL Queries:**
+    - `character`
+    - `characters`
+
+    **Example Queries:**
+    ```graphql
+    # character - Get a single character by ID
+    query {
+      character(filters: { id: "" }) {
+        id
+    name
+    status
+    species
+    gender
+    image
+      }
+    }
+
+    # characters - Search for characters with optional filters and pagination
+    query {
+      characters(filters: { filters: {} }) {
+        ...
+      }
+    }
+    ```
+  version: 1.0.0
+servers:
+  - url: http://localhost:4000
+    description: Development server
+tags:
+  - name: GraphQL
+    description: GraphQL API endpoints
+  - name: Health
+    description: Health check endpoints
+paths:
+  /graphql:
+    post:
+      tags:
+        - GraphQL
+      summary: GraphQL endpoint
+      description: Main GraphQL endpoint for all character operations
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/GraphQLRequest"
+      responses:
+        "200":
+          description: Successful GraphQL response
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GraphQLResponse"
+  /health:
+    get:
+      tags:
+        - Health
+      summary: Health check endpoint
+      description: Returns the health status of the API service
+      responses:
+        "200":
+          description: Service is healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthResponse"
+components:
+  schemas:
+    HealthResponse:
+      type: object
+      properties:
+        status:
+          type: string
+          enum:
+            - healthy
+            - unhealthy
+        timestamp:
+          type: string
+          format: date-time
+        service:
+          type: string
+        version:
+          type: string
+      required:
+        - status
+        - timestamp
+        - service
+        - version
+    GraphQLRequest:
+      type: object
+      properties:
+        query:
+          type: string
+          description: GraphQL query string
+        variables:
+          type: object
+          description: Query variables
+        operationName:
+          type: string
+          description: Operation name
+      required:
+        - query
+    GraphQLResponse:
+      type: object
+      properties:
+        data:
+          type: object
+          description: GraphQL response data
+        errors:
+          type: array
+          items:
+            type: object
+          description: GraphQL errors (if any)
+    Character:
+      type: object
+      properties:
+        id:
+          type: string
+          description: Character ID
+        name:
+          type: string
+          description: Character name
+        status:
+          type: string
+          enum:
+            - Alive
+            - Dead
+            - unknown
+        species:
+          type: string
+          description: Character species
+        type:
+          type: string
+          description: Character type/subspecies
+        gender:
+          type: string
+          enum:
+            - Male
+            - Female
+            - Genderless
+            - unknown
+        image:
+          type: string
+          format: uri
+          description: Character image URL
+        url:
+          type: string
+          format: uri
+          description: Character API URL
+        created:
+          type: string
+          format: date-time
+          description: Creation timestamp
+      required:
+        - id
+        - name
+        - status
+        - species
+        - gender
+        - image
+        - url
+        - created
+    Location:
+      type: object
+      properties:
+        name:
+          type: string
+          description: Location name
+        url:
+          type: string
+          format: uri
+          description: Location API URL
+      required:
+        - name
+        - url
+    CharacterFilterInput:
+      type: object
+      properties:
+        name:
+          type: string
+          description: Filter by character name (partial match)
+        status:
+          type: string
+          enum:
+            - Alive
+            - Dead
+            - unknown
+          description: Filter by character status
+        species:
+          type: string
+          description: Filter by character species
+        gender:
+          type: string
+          enum:
+            - Male
+            - Female
+            - Genderless
+            - unknown
+          description: Filter by character gender
+        page:
+          type: integer
+          minimum: 1
+          default: 1
+          description: Page number for pagination
+        limit:
+          type: integer
+          minimum: 1
+          maximum: 100
+          default: 20
+          description: Number of items per page
+    CharactersResponse:
+      type: object
+      properties:
+        characters:
+          type: array
+          items:
+            $ref: "#/components/schemas/Character"
+          description: List of characters
+        total:
+          type: integer
+          description: Total number of characters matching filters
+        page:
+          type: integer
+          description: Current page number
+        totalPages:
+          type: integer
+          description: Total number of pages
+        hasNextPage:
+          type: boolean
+          description: Whether there is a next page
+        hasPreviousPage:
+          type: boolean
+          description: Whether there is a previous page
+      required:
+        - characters
+        - total
+        - page
+        - totalPages
+        - hasNextPage
+        - hasPreviousPage

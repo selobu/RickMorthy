@@ -1,5 +1,5 @@
 import { Character as CharacterModel } from '../database/models/Character';
-import { Character as GraphQLCharacter, CharacterResponse, CharacterFilterInput } from '../graphql/schema/types';
+import { Character as GraphQLCharacter, CharactersResponse, CharacterFilterInput } from '../graphql/generated/types';
 import { RickMortyApiService } from './rickmorty-api.service';
 import { CacheService } from '../cache/redis';
 import { logger } from '../utils/logger';
@@ -35,12 +35,11 @@ export class CharacterService {
   }
 
   @timing('CharacterService.searchCharacters')
-  async searchCharacters(filters: CharacterFilterInput): Promise<CharacterResponse> {
+  async searchCharacters(filters: CharacterFilterInput): Promise<CharactersResponse> {
     const { 
       name, 
       status, 
       species, 
-      type, 
       gender, 
       page, 
       limit 
@@ -73,10 +72,6 @@ export class CharacterService {
       where.species = species;
     }
     
-    if (type && type !== 'any') {
-      where.type = type;
-    }
-    
     if (gender && gender !== 'any') {
       where.gender = gender;
     }
@@ -102,7 +97,7 @@ export class CharacterService {
 
       const characters = rows.map(this.mapToGraphQLType);
       
-      const result: CharacterResponse = {
+      const result: CharactersResponse = {
         characters,
         total: count,
         page: pageNumber,

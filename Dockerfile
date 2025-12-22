@@ -12,10 +12,11 @@ COPY tsconfig.json ./
 # Install dependencies
 RUN npm install --only=production
 
-# Copy source code
+# Copy source code and scripts
 COPY src ./src
+COPY scripts ./scripts
 
-# Build TypeScript
+# Build TypeScript and copy assets
 RUN npm run build
 
 # Stage 2: Production stage
