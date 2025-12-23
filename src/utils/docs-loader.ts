@@ -11,7 +11,7 @@ export class DocsLoader {
    * Load OpenAPI documentation from file or generate it
    */
   static loadOpenAPIDocs(): any {
-    const staticPath = path.join(__dirname, '../docs/openapi.yaml');
+    const staticPath = path.join(__dirname, '../docs/openapi-generated.yaml');
     const generatedPath = path.join(__dirname, '../docs/openapi-generated.yaml');
     
     try {
@@ -114,7 +114,7 @@ export class DocsLoader {
    * Get documentation statistics
    */
   static getDocsStats(): { hasStatic: boolean; hasGenerated: boolean; needsRegeneration: boolean } {
-    const staticPath = path.join(__dirname, '../docs/openapi.yaml');
+    const staticPath = path.join(__dirname, '../docs/openapi-generated.yaml');
     const generatedPath = path.join(__dirname, '../docs/openapi-generated.yaml');
     const schemaPath = path.join(__dirname, '../graphql/schema/character.graphql');
     

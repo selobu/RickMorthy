@@ -94,3 +94,31 @@ AggregateError [ECONNREFUSED]:
     at internalConnectMultiple (node:net:1134:18)
     at afterConnectMultiple (node:net:1715:7)
     at TCPConnectWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-12-22 16:48:26 [error]: Test error message {
+  "service": "app"
+}
+2025-12-22 16:49:20 [error]: Test error message {
+  "service": "app"
+}
+2025-12-22 16:49:45 [error]: Test error message {
+  "service": "app"
+}
+2025-12-23 10:09:19 [error]: Error searching characters: Cannot read properties of undefined (reading 'toString') {
+  "service": "app"
+}
+TypeError: Cannot read properties of undefined (reading 'toString')
+    at mapToGraphQLType (C:\Users\selob\Proyectos\RickMorthy\src\services\character.service.ts:354:33)
+    at Array.map (<anonymous>)
+    at CharacterService.searchCharacters (C:\Users\selob\Proyectos\RickMorthy\src\services\character.service.ts:98:31)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async CharacterResolver.characters (C:\Users\selob\Proyectos\RickMorthy\src\graphql\resolvers\character.resolver.ts:50:22)
+2025-12-23 10:09:19 [error]: Error searching characters: Failed to search characters {
+  "service": "app"
+}
+Error: Failed to search characters
+    at CharacterService.searchCharacters (C:\Users\selob\Proyectos\RickMorthy\src\services\character.service.ts:115:13)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async CharacterResolver.characters (C:\Users\selob\Proyectos\RickMorthy\src\graphql\resolvers\character.resolver.ts:50:22)
+2025-12-23 10:09:19 [error]: GraphQL Error: Failed to search characters: Failed to search characters {
+  "service": "app"
+}

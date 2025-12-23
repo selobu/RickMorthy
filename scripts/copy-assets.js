@@ -14,8 +14,7 @@ function copyAssets() {
   
   // Files and directories to copy (relative to src)
   const assetsToCopy = [
-    'docs/openapi.yaml',
-    'graphql/schema/character.graphql',
+    'docs/openapi-generated.yaml',
     'graphql/schema/schema.graphql'
   ];
   
