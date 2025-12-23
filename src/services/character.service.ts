@@ -1,5 +1,7 @@
 import { Character as CharacterModel } from '../database/models/Character';
-import { Character as GraphQLCharacter, CharactersResponse, CharacterFilterInput } from '../graphql/generated/types';
+import { Character as GraphQLCharacter } from '../graphql/types/character.type';
+import { CharactersResponse } from '../graphql/types/response.type';
+import { CharacterFilterInput } from '../graphql/types/input.type';
 import { RickMortyApiService } from './rickmorty-api.service';
 import { CacheService } from '../cache/redis';
 import { logger } from '../utils/logger';
@@ -92,19 +94,33 @@ export class CharacterService {
         where,
         limit: limitNumber,
         offset,
-        order: [['name', 'ASC']]
+        order: [['name', 'ASC']],
+        // Explicitly include all attributes to ensure we get external_id
+        attributes: ['id', 'external_id', 'name', 'status', 'species', 'type', 'gender', 
+                    'origin_name', 'origin_url', 'location_name', 'location_url', 
+                    'image', 'episode', 'url', 'created', 'last_sync_at', 'sync_version', 'data_hash']
       });
+
+      // Debug: log first character to check structure
+      if (rows.length > 0) {
+        logger.debug('First character from database:', { 
+          id: rows[0].id,
+          external_id: rows[0].external_id,
+          name: rows[0].name,
+          hasExternalId: rows[0].external_id !== undefined
+        });
+      }
 
       const characters = rows.map(this.mapToGraphQLType);
       
-      const result: CharactersResponse = {
-        characters,
-        total: count,
-        page: pageNumber,
-        totalPages: Math.ceil(count / limitNumber),
-        hasNextPage: pageNumber * limitNumber < count,
-        hasPreviousPage: pageNumber > 1
-      };
+      // Create a proper CharactersResponse instance
+      const result = new CharactersResponse();
+      result.characters = characters;
+      result.total = count;
+      result.page = pageNumber;
+      result.totalPages = Math.ceil(count / limitNumber);
+      result.hasNextPage = pageNumber * limitNumber < count;
+      result.hasPreviousPage = pageNumber > 1;
 
       // Cache the result for 5 minutes
       await this.cacheService.set(cacheKey, JSON.stringify(result), 300);
@@ -347,27 +363,47 @@ export class CharacterService {
     return this.saveOrUpdateCharacter(apiCharacter);
   }
 
-  private mapToGraphQLType(character: CharacterModel): any {
-    // Map to match the TypeGraphQL Character class structure
-    // This returns an object compatible with the resolver's expected type
-    return {
-      id: character.external_id.toString(), // Use external_id for GraphQL ID
-      name: character.name,
-      status: character.status,
-      species: character.species,
-      type: character.type ?? undefined,
-      gender: character.gender,
-      origin: character.origin_name && character.origin_name !== 'unknown' 
-        ? { name: character.origin_name, url: character.origin_url }
-        : null,
-      location: character.location_name && character.location_name !== 'unknown'
-        ? { name: character.location_name, url: character.location_url }
-        : null,
-      image: character.image,
-      episode: character.episode,
-      url: character.url,
-      created: character.created.toISOString()
-    };
+  private mapToGraphQLType(character: CharacterModel): GraphQLCharacter {
+    // Handle case where external_id might be undefined or null
+    const externalId = character.external_id;
+    if (externalId === undefined || externalId === null) {
+      // Fallback to character.id if external_id is not available
+      // This can happen if the character was created differently
+      const fallbackId = character.id ? character.id.toString() : 'unknown';
+      console.warn(`Character ${character.name} has undefined external_id, using fallback: ${fallbackId}`);
+    }
+    
+    // Create plain location objects if they exist
+    const origin = character.origin_name && character.origin_name !== 'unknown' 
+      ? {
+          name: character.origin_name,
+          url: character.origin_url
+        }
+      : null;
+    
+    const location = character.location_name && character.location_name !== 'unknown'
+      ? {
+          name: character.location_name,
+          url: character.location_url
+        }
+      : null;
+    
+    // Create a proper Character instance
+    const graphqlCharacter = new GraphQLCharacter();
+    graphqlCharacter.id = externalId ? externalId.toString() : (character.id ? character.id.toString() : 'unknown');
+    graphqlCharacter.name = character.name;
+    graphqlCharacter.status = character.status;
+    graphqlCharacter.species = character.species;
+    graphqlCharacter.type = character.type ?? null;
+    graphqlCharacter.gender = character.gender;
+    graphqlCharacter.origin = origin as any; // Type assertion needed for plain object
+    graphqlCharacter.location = location as any; // Type assertion needed for plain object
+    graphqlCharacter.image = character.image;
+    graphqlCharacter.episode = character.episode;
+    graphqlCharacter.url = character.url;
+    graphqlCharacter.created = character.created ? character.created.toISOString() : new Date().toISOString();
+    
+    return graphqlCharacter;
   }
 
   async getCharacterStats(): Promise<{

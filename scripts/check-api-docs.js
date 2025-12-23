@@ -181,7 +181,7 @@ async function main() {
     console.log('❌ API documentation endpoint not found on any running server');
     console.log('\n🔧 Common fixes:');
     console.log('   1. Make sure swagger-ui-express is installed: npm install swagger-ui-express');
-    console.log('   2. Check that src/docs/openapi.yaml exists');
+    console.log('   2. Check that src/docs/openapi-generated.yaml exists');
     console.log('   3. Restart the server after making changes');
     console.log('   4. Check server logs for errors loading documentation');
   }

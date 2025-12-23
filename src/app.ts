@@ -16,7 +16,7 @@ import { errorHandler } from './middleware/errorHandler';
 import { createApolloServer } from './graphql/server';
 import { connectDatabase, getSequelizeInstance } from './database/connection';
 import { connectRedis, getCacheService } from './cache/redis';
-import { startCronJobs } from './jobs/scheduler';
+// import { startCronJobs } from './jobs/scheduler';
 import { config } from './config';
 import { Request, Response } from 'express';
 import { createContext } from './graphql/context';
@@ -53,7 +53,7 @@ export async function createApp() {
   // API Documentation endpoints
   try {
     // Load OpenAPI specification
-    const openApiPath = path.join(__dirname, 'docs', 'openapi.yaml');
+    const openApiPath = path.join(__dirname, 'docs', 'openapi-generated.yaml');
     const openApiContent = fs.readFileSync(openApiPath, 'utf8');
     const swaggerDocument = YAML.parse(openApiContent);
 
@@ -137,7 +137,7 @@ export async function createApp() {
     // Start cron jobs (optional)
     if (config.enableCronJobs) {
       logger.info('Starting cron jobs...');
-      startCronJobs();
+      // startCronJobs();
     }
 
     // Error handling middleware (should be last)

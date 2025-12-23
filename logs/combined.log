@@ -619,3 +619,373 @@ AggregateError [ECONNREFUSED]:
   "contentLength": "0",
   "ip": "::1"
 }
+2025-12-22 16:48:26 [error]: Test error message {
+  "service": "app"
+}
+2025-12-22 16:49:20 [error]: Test error message {
+  "service": "app"
+}
+2025-12-22 16:49:45 [error]: Test error message {
+  "service": "app"
+}
+2025-12-23 10:07:05 [info]: API documentation available at /api-docs {
+  "service": "app"
+}
+2025-12-23 10:07:05 [info]: Connecting to database... {
+  "service": "app"
+}
+2025-12-23 10:07:05 [info]: Database connection established successfully {
+  "service": "app"
+}
+2025-12-23 10:07:05 [info]: Database models synchronized {
+  "service": "app"
+}
+2025-12-23 10:07:05 [info]: Database connected successfully {
+  "service": "app"
+}
+2025-12-23 10:07:05 [info]: Connecting to Redis... {
+  "service": "app"
+}
+2025-12-23 10:07:05 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-23 10:07:05 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-23 10:07:05 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-23 10:07:05 [info]: Building GraphQL schema... {
+  "service": "app"
+}
+2025-12-23 10:07:05 [info]: Setting up GraphQL server... {
+  "service": "app"
+}
+2025-12-23 10:07:05 [info]: GraphQL server ready at http://localhost:4000/graphql {
+  "service": "app"
+}
+2025-12-23 10:07:05 [info]: Starting cron jobs... {
+  "service": "app"
+}
+2025-12-23 10:07:05 [info]: Server starting on port 4000 {
+  "service": "app"
+}
+2025-12-23 10:07:05 [info]: GraphQL schema built successfully {
+  "service": "app"
+}
+2025-12-23 10:07:44 [info]: API documentation available at /api-docs {
+  "service": "app"
+}
+2025-12-23 10:07:48 [info]: Connecting to database... {
+  "service": "app"
+}
+2025-12-23 10:07:49 [info]: Database connection established successfully {
+  "service": "app"
+}
+2025-12-23 10:07:49 [info]: Database models synchronized {
+  "service": "app"
+}
+2025-12-23 10:07:49 [info]: Database connected successfully {
+  "service": "app"
+}
+2025-12-23 10:07:50 [info]: Connecting to Redis... {
+  "service": "app"
+}
+2025-12-23 10:07:51 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-23 10:07:51 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-23 10:07:52 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-23 10:07:53 [info]: Building GraphQL schema... {
+  "service": "app"
+}
+2025-12-23 10:07:52 [info]: Setting up GraphQL server... {
+  "service": "app"
+}
+2025-12-23 10:08:02 [info]: GraphQL server ready at http://localhost:4000/graphql {
+  "service": "app"
+}
+2025-12-23 10:08:05 [info]: Starting cron jobs... {
+  "service": "app"
+}
+2025-12-23 10:08:08 [info]: Server starting on port 4000 {
+  "service": "app"
+}
+2025-12-23 10:07:53 [info]: GraphQL schema built successfully {
+  "service": "app"
+}
+2025-12-23 10:08:45 [info]: API documentation available at /api-docs {
+  "service": "app"
+}
+2025-12-23 10:08:45 [info]: Connecting to database... {
+  "service": "app"
+}
+2025-12-23 10:08:45 [info]: Database connection established successfully {
+  "service": "app"
+}
+2025-12-23 10:08:45 [info]: Database models synchronized {
+  "service": "app"
+}
+2025-12-23 10:08:45 [info]: Database connected successfully {
+  "service": "app"
+}
+2025-12-23 10:08:45 [info]: Connecting to Redis... {
+  "service": "app"
+}
+2025-12-23 10:08:45 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-23 10:08:45 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-23 10:08:45 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-23 10:08:45 [info]: Building GraphQL schema... {
+  "service": "app"
+}
+2025-12-23 10:08:45 [info]: Setting up GraphQL server... {
+  "service": "app"
+}
+2025-12-23 10:08:45 [info]: GraphQL server ready at http://localhost:4000/graphql {
+  "service": "app"
+}
+2025-12-23 10:08:45 [info]: Starting cron jobs... {
+  "service": "app"
+}
+2025-12-23 10:08:45 [info]: Server starting on port 4000 {
+  "service": "app"
+}
+2025-12-23 10:08:45 [info]: GraphQL schema built successfully {
+  "service": "app"
+}
+2025-12-23 10:09:07 [info]: Request started: GET /graphql from ::1 {
+  "service": "app"
+}
+2025-12-23 10:09:07 [info]: Request completed: GET /graphql 200 0b 11ms {
+  "service": "app",
+  "method": "GET",
+  "url": "/graphql",
+  "status": 200,
+  "duration": 11,
+  "contentLength": "0",
+  "ip": "::1"
+}
+2025-12-23 10:09:11 [info]: Request started: POST /graphql from ::1 {
+  "service": "app"
+}
+2025-12-23 10:09:11 [info]: Request completed: POST /graphql 200 0b 42ms {
+  "service": "app",
+  "method": "POST",
+  "url": "/graphql",
+  "status": 200,
+  "duration": 42,
+  "contentLength": "0",
+  "ip": "::1"
+}
+2025-12-23 10:09:16 [info]: Request started: POST /graphql from ::1 {
+  "service": "app"
+}
+2025-12-23 10:09:17 [info]: Request completed: POST /graphql 200 0b 51ms {
+  "service": "app",
+  "method": "POST",
+  "url": "/graphql",
+  "status": 200,
+  "duration": 51,
+  "contentLength": "0",
+  "ip": "::1"
+}
+2025-12-23 10:09:19 [info]: Request started: POST /graphql from ::1 {
+  "service": "app"
+}
+2025-12-23 10:09:19 [info]: Searching characters with filters: {
+  "service": "app"
+}
+2025-12-23 10:09:19 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-23 10:09:19 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-23 10:09:19 [error]: Error searching characters: Cannot read properties of undefined (reading 'toString') {
+  "service": "app"
+}
+TypeError: Cannot read properties of undefined (reading 'toString')
+    at mapToGraphQLType (C:\Users\selob\Proyectos\RickMorthy\src\services\character.service.ts:354:33)
+    at Array.map (<anonymous>)
+    at CharacterService.searchCharacters (C:\Users\selob\Proyectos\RickMorthy\src\services\character.service.ts:98:31)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async CharacterResolver.characters (C:\Users\selob\Proyectos\RickMorthy\src\graphql\resolvers\character.resolver.ts:50:22)
+2025-12-23 10:09:19 [error]: Error searching characters: Failed to search characters {
+  "service": "app"
+}
+Error: Failed to search characters
+    at CharacterService.searchCharacters (C:\Users\selob\Proyectos\RickMorthy\src\services\character.service.ts:115:13)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async CharacterResolver.characters (C:\Users\selob\Proyectos\RickMorthy\src\graphql\resolvers\character.resolver.ts:50:22)
+2025-12-23 10:09:19 [error]: GraphQL Error: Failed to search characters: Failed to search characters {
+  "service": "app"
+}
+2025-12-23 10:09:19 [info]: Request completed: POST /graphql 200 154b 93ms {
+  "service": "app",
+  "method": "POST",
+  "url": "/graphql",
+  "status": 200,
+  "duration": 93,
+  "contentLength": "154",
+  "ip": "::1"
+}
+2025-12-23 10:09:21 [info]: Request started: POST /graphql from ::1 {
+  "service": "app"
+}
+2025-12-23 10:09:21 [info]: Request completed: POST /graphql 200 0b 36ms {
+  "service": "app",
+  "method": "POST",
+  "url": "/graphql",
+  "status": 200,
+  "duration": 36,
+  "contentLength": "0",
+  "ip": "::1"
+}
+2025-12-23 10:53:32 [info]: API documentation available at /api-docs {
+  "service": "app"
+}
+2025-12-23 10:53:32 [info]: Connecting to database... {
+  "service": "app"
+}
+2025-12-23 10:53:32 [info]: Database connection established successfully {
+  "service": "app"
+}
+2025-12-23 10:53:32 [info]: Database models synchronized {
+  "service": "app"
+}
+2025-12-23 10:53:32 [info]: Database connected successfully {
+  "service": "app"
+}
+2025-12-23 10:53:32 [info]: Connecting to Redis... {
+  "service": "app"
+}
+2025-12-23 10:53:32 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-23 10:53:32 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-23 10:53:32 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-23 10:53:32 [info]: Building GraphQL schema... {
+  "service": "app"
+}
+2025-12-23 10:53:32 [info]: Setting up GraphQL server... {
+  "service": "app"
+}
+2025-12-23 10:53:32 [info]: GraphQL server ready at http://localhost:4000/graphql {
+  "service": "app"
+}
+2025-12-23 10:53:32 [info]: Starting cron jobs... {
+  "service": "app"
+}
+2025-12-23 10:53:32 [info]: Server starting on port 4000 {
+  "service": "app"
+}
+2025-12-23 10:53:32 [info]: GraphQL schema built successfully {
+  "service": "app"
+}
+2025-12-23 10:54:53 [info]: API documentation available at /api-docs {
+  "service": "app"
+}
+2025-12-23 10:54:53 [info]: Connecting to database... {
+  "service": "app"
+}
+2025-12-23 10:54:53 [info]: Database connection established successfully {
+  "service": "app"
+}
+2025-12-23 10:54:53 [info]: Database models synchronized {
+  "service": "app"
+}
+2025-12-23 10:54:53 [info]: Database connected successfully {
+  "service": "app"
+}
+2025-12-23 10:54:53 [info]: Connecting to Redis... {
+  "service": "app"
+}
+2025-12-23 10:54:53 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-23 10:54:53 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-23 10:54:53 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-23 10:54:53 [info]: Building GraphQL schema... {
+  "service": "app"
+}
+2025-12-23 10:54:53 [info]: Setting up GraphQL server... {
+  "service": "app"
+}
+2025-12-23 10:54:54 [info]: GraphQL server ready at http://localhost:4000/graphql {
+  "service": "app"
+}
+2025-12-23 10:54:54 [info]: Starting cron jobs... {
+  "service": "app"
+}
+2025-12-23 10:54:54 [info]: Server starting on port 4000 {
+  "service": "app"
+}
+2025-12-23 10:54:54 [info]: GraphQL schema built successfully {
+  "service": "app"
+}
+2025-12-23 10:54:54 [info]: Request started: POST /graphql from ::1 {
+  "service": "app"
+}
+2025-12-23 10:54:54 [info]: Request completed: POST /graphql 200 0b 14ms {
+  "service": "app",
+  "method": "POST",
+  "url": "/graphql",
+  "status": 200,
+  "duration": 14,
+  "contentLength": "0",
+  "ip": "::1"
+}
+2025-12-23 10:54:58 [info]: Request started: POST /graphql from ::1 {
+  "service": "app"
+}
+2025-12-23 10:54:58 [info]: Searching characters with filters: {
+  "service": "app"
+}
+2025-12-23 10:54:58 [info]: Redis ready {
+  "service": "app"
+}
+2025-12-23 10:54:58 [info]: Redis connected successfully {
+  "service": "app"
+}
+2025-12-23 10:54:58 [info]: Found 20 characters out of 826 total {
+  "service": "app"
+}
+2025-12-23 10:54:58 [info]: Request completed: POST /graphql 200 0b 49ms {
+  "service": "app",
+  "method": "POST",
+  "url": "/graphql",
+  "status": 200,
+  "duration": 49,
+  "contentLength": "0",
+  "ip": "::1"
+}
+2025-12-23 10:55:02 [info]: Request started: POST /graphql from ::1 {
+  "service": "app"
+}
+2025-12-23 10:55:02 [info]: Request completed: POST /graphql 200 0b 12ms {
+  "service": "app",
+  "method": "POST",
+  "url": "/graphql",
+  "status": 200,
+  "duration": 12,
+  "contentLength": "0",
+  "ip": "::1"
+}

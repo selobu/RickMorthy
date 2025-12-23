@@ -157,7 +157,7 @@ async function main() {
       console.log('   Possible causes:');
       console.log('   1. Server is running but API docs route is not configured');
       console.log('   2. Check src/app.ts for swagger-ui-express setup');
-      console.log('   3. Verify src/docs/openapi.yaml file exists');
+      console.log('   3. Verify src/docs/openapi-generated.yaml file exists');
     }
     
     if (connectionErrorPorts.length === testPorts.length) {

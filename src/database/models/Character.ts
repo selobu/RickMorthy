@@ -26,25 +26,29 @@ interface CharacterCreationAttributes extends Optional<CharacterAttributes, 'id'
 
 export class Character extends Model<CharacterAttributes, CharacterCreationAttributes> 
   implements CharacterAttributes {
-  public id!: number;
-  public name!: string;
-  public status!: string;
-  public species!: string;
-  public type!: string | null;
-  public gender!: string;
-  public origin_name!: string;
-  public origin_url!: string;
-  public location_name!: string;
-  public location_url!: string;
-  public image!: string;
-  public episode!: string[];
-  public url!: string;
-  public created!: Date;
-  public external_id!: number;
-  public last_sync_at!: Date | null;
-  public sync_version!: number;
-  public data_hash!: string | null;
-
+  // Remove public class fields to avoid shadowing Sequelize getters/setters
+  // These will be available through Model's getters/setters
+  
+  // Interface implementation - declare all properties from CharacterAttributes
+  declare id: number;
+  declare name: string;
+  declare status: string;
+  declare species: string;
+  declare type: string | null;
+  declare gender: string;
+  declare origin_name: string;
+  declare origin_url: string;
+  declare location_name: string;
+  declare location_url: string;
+  declare image: string;
+  declare episode: string[];
+  declare url: string;
+  declare created: Date;
+  declare external_id: number;
+  declare last_sync_at: Date | null;
+  declare sync_version: number;
+  declare data_hash: string | null;
+  
   public readonly created_at!: Date;
   public readonly updated_at!: Date;
   

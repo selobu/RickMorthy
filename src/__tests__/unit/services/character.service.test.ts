@@ -2,6 +2,7 @@ import { CharacterService } from '../../../services/character.service';
 import { CacheService } from '../../../cache/redis';
 import { RickMortyApiService } from '../../../services/rickmorty-api.service';
 import { Character as CharacterModel } from '../../../database/models/Character';
+import { Character as GraphQLCharacter } from '../../../graphql/types/character.type';
 import { DataHasher } from '../../../utils/data-hash';
 import { mock } from 'jest-mock-extended';
 import { Op } from 'sequelize';
@@ -24,6 +25,37 @@ jest.mock('../../../decorators/timing', () => ({
     };
   }
 }));
+
+// Helper function to create a GraphQLCharacter instance for testing
+function createGraphQLCharacter(data: any): GraphQLCharacter {
+  const character = new GraphQLCharacter();
+  character.id = data.id;
+  character.name = data.name;
+  character.status = data.status;
+  character.species = data.species;
+  character.type = data.type;
+  character.gender = data.gender;
+  character.image = data.image;
+  character.episode = data.episode;
+  character.url = data.url;
+  character.created = data.created;
+  
+  if (data.origin && data.origin.name) {
+    character.origin = {
+      name: data.origin.name,
+      url: data.origin.url
+    };
+  }
+  
+  if (data.location && data.location.name) {
+    character.location = {
+      name: data.location.name,
+      url: data.location.url
+    };
+  }
+  
+  return character;
+}
 
 describe('CharacterService', () => {
   let characterService: CharacterService;
